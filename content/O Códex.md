@@ -21,34 +21,35 @@ title: O Códex
 
 ## Das relíquias
 
-8. **Uma relíquia por herói.** Ao fim da Era, cada um escolhe um item que dropou ou comprou durante a jornada.
+8. **Uma relíquia por herói.** Ao fim da Era, cada um escolhe um equipamento que dropou ou comprou durante a jornada.
 9. **A relíquia passa adiante.** Ela é entregue ao personagem que o mesmo jogador criar na Era seguinte e fica registrada no [[O Relicário|Relicário]].
-10. **Cartas de MVP não atravessam Eras.** O poder precisa ser reconquistado.
+10. **Cartas de MVP não atravessam Eras.** Nem como relíquia, nem pelo cofre. O poder precisa ser reconquistado.
 
 ## Do cofre
 
 11. **O cofre é da guilda, não de um herói.** O Tesoureiro da Guilda guarda o zeny que atravessa as Eras.
 12. **Só se deposita depois da vitória.** O cofre só aceita depósitos quando o Senhor da Era cai.
-13. **O portal cobra pedágio.** A cada travessia de Era, o cofre perde 30% do que guarda.
+13. **O portal cobra pedágio.** A cada travessia de Era, o cofre perde 30% do zeny que guarda. Os itens atravessam inteiros.
 14. **A partilha é igual.** No início de cada Era, cada herói pode sacar até um quinto do cofre. O que não for sacado continua guardado.
+15. **O cofre também guarda o que não se veste.** Consumíveis, materiais e cartas vão para o cofre da guilda, sem pedágio, e qualquer herói pode retirá-los. Equipamento só atravessa a Era como relíquia. O que não for guardado se perde com a Era.
 
 ## Do mercador
 
-15. **O Mercador de Cartas vende o que vocês caçaram.** A cada Era, ele traz cartas das criaturas mais abatidas na Era anterior, uma de cada, por zeny.
-16. **Quem chegar primeiro, leva.** Não há limite de compras, e a carta vendida não volta naquela Era.
-17. **Cartas de Senhores não estão à venda.** Nem por todo o zeny de Rune-Midgard.
+16. **O Mercador de Cartas vende o que vocês caçaram.** A cada Era, ele traz cartas das criaturas mais abatidas na Era anterior, uma de cada, por zeny.
+17. **Quem chegar primeiro, leva.** Não há limite de compras, e a carta vendida não volta naquela Era.
+18. **Cartas de Senhores não estão à venda.** Nem por todo o zeny de Rune-Midgard.
 
 ## Dos itens divinos
 
-18. **Os quatro Selos Divinos se rompem pelo esforço de muitas Eras.** Cada herói pode romper cada selo uma única vez; os selos lembram de todos os que vieram antes.
-19. **A forja consome os selos.** Quando o anão forja um item divino, os quatro selos se fecham de novo, e o próximo exige um ciclo inteiro.
-20. **Item divino não tem privilégio.** Ele só atravessa a Era se for a relíquia escolhida por seu dono.
-21. **Sem líder, sem forja.** A cada Era, a guilda precisa ser refundada, e só o seu líder é atendido pelo anão.
+19. **Os quatro Selos Divinos se rompem pelo esforço de muitas Eras.** Cada herói pode romper cada selo uma única vez; os selos lembram de todos os que vieram antes.
+20. **A forja consome os selos.** Quando o anão forja um item divino, os quatro selos se fecham de novo, e o próximo exige um ciclo inteiro.
+21. **Item divino não tem privilégio.** Ele só atravessa a Era se for a relíquia escolhida por seu dono.
+22. **Sem líder, sem forja.** A cada Era, a guilda precisa ser refundada, e só o seu líder é atendido pelo anão.
 
 ## Do servidor
 
-22. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para entregar as relíquias e preparar a Era.
-23. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
+23. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para entregar as relíquias e preparar a Era.
+24. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
 
 ---
 

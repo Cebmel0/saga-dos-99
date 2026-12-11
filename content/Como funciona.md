@@ -25,7 +25,7 @@ Cada encontro é uma **run**, e o projeto pega emprestada a estrutura dos jogos 
 | Cada run começa do zero | Todo mundo cria um personagem novo, no nível 1 |
 | Objetivo claro por run | Chegar ao 99 e derrotar o boss escolhido para aquela run |
 | Falhar tem consequência | Se a party inteira morrer no boss, a run não conta |
-| Progressão entre runs | Ao fim da run, cada jogador guarda **um item** para o personagem da próxima |
+| Progressão entre runs | Ao fim da run, cada jogador guarda **um equipamento** para o personagem da próxima; consumíveis, materiais e cartas vão para um cofre coletivo |
 | Moeda que atravessa as runs | Ao fim da run, o zeny vai para um cofre coletivo (perde 30% por run); na seguinte, cada um saca até 1/5 |
 | Mapa que vai sendo revelado | Não há teleporte livre: a Kafra só leva a cidades, campos e entradas de masmorra que alguém do grupo já visitou, em qualquer run |
 | Objetivo de longo prazo | As quests dos Selos Divinos somam o progresso de todas as runs; quando os quatro selos caem, o líder da guilda forja um item divino |
@@ -53,7 +53,7 @@ Detalhes em [[As Leis do Mundo]]. O retrato atualizado fica em [[O Estado do Mun
 1. Personagem novo a cada run.
 2. Cada jogador escolhe uma classe que ainda não foi zerada.
 3. A run termina quando a party chega ao 99 e derrota o boss.
-4. Cada jogador leva um item para a run seguinte (cartas de MVP não contam).
+4. Cada jogador leva um equipamento para a run seguinte. Consumíveis, materiais e cartas (menos as de MVP) vão para o cofre da guilda.
 5. O servidor roda com rates aceleradas (ponto de partida: 50x de EXP), para que a run caiba em um encontro. O valor será ajustado depois da primeira run.
 
 As regras completas, com o tom da campanha, estão em [[O Códex]]. O andamento das classes fica em [[O Panteão]].
