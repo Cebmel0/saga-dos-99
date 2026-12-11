@@ -48,6 +48,8 @@ Nenhum portal leva a um lugar onde ninguém da guilda pisou. O primeiro herói a
 
 No início de cada Era, um presságio é sorteado e marca a jornada: colheita farta, fome de batalha, maré de sorte, mundo hostil, a noite em que os Nêmesis vingados se erguem de novo, ou a escassez.
 
+A Era I nasce sem presságio: o primeiro portal se abre sob um céu limpo, e o primeiro sinal só aparece quando ele se fechar, para marcar a Era II.
+
 ---
 
 O estado atual do mundo, Era após Era, fica registrado em [[O Estado do Mundo]].

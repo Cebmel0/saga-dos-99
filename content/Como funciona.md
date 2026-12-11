@@ -43,7 +43,7 @@ O servidor guarda o que acontece em cada run e muda o mundo para a run seguinte:
 - O monstro que matar um jogador volta nas runs seguintes como um mini-boss com nome, até alguém derrotá-lo.
 - Cada morte deixa uma lápide no local.
 - Boss nunca enfrentado fica mais forte a cada run.
-- Cada run sorteia um modificador (mais EXP, mais drop, mais monstros etc.).
+- Cada run sorteia um modificador (mais EXP, mais drop, mais monstros etc.). A primeira run não tem modificador: é o test drive.
 - O teleporte só leva a lugares que o grupo já visitou, e os caminhos abertos valem para as runs seguintes.
 
 Detalhes em [[As Leis do Mundo]]. O retrato atualizado fica em [[O Estado do Mundo]].
