@@ -8,7 +8,7 @@ Esta página é atualizada depois de cada Era, a partir dos registros do servido
 
 ## Presságio da próxima Era
 
-*Será revelado antes da Era I.*
+*A Era I não tem presságio. O primeiro será revelado quando o portal da Era I se fechar.*
 
 ## O cofre da guilda
 
