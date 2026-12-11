@@ -10,6 +10,14 @@ Esta página é atualizada depois de cada Era, a partir dos registros do servido
 
 *Será revelado antes da Era I.*
 
+## O cofre da guilda
+
+*Vazio. O primeiro depósito vem depois do primeiro Senhor derrubado.*
+
+## A banca do Mercador
+
+*O Mercador de Cartas chega na Era II, trazendo o que vocês caçarem na Era I.*
+
 ## Campos devastados
 
 *Nenhum, ainda.*

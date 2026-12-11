@@ -26,6 +26,8 @@ Cada encontro é uma **run**, e o projeto pega emprestada a estrutura dos jogos 
 | Objetivo claro por run | Chegar ao 99 e derrotar o boss escolhido para aquela run |
 | Falhar tem consequência | Se a party inteira morrer no boss, a run não conta |
 | Progressão entre runs | Ao fim da run, cada jogador guarda **um item** para o personagem da próxima |
+| Moeda que atravessa as runs | Ao fim da run, o zeny vai para um cofre coletivo (perde 30% por run); na seguinte, cada um saca até 1/5 |
+| Loja entre runs | Um mercador vende cartas das espécies mais caçadas na run anterior |
 | Conteúdo que vai sendo desbloqueado | Classes já zeradas saem da lista; as transclasses só liberam depois de zerar as classes básicas |
 
 O resultado é um ciclo curto e intenso (uma run por encontro), com uma progressão lenta que acompanha o grupo ao longo dos anos.
