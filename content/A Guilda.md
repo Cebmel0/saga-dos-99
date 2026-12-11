@@ -8,11 +8,11 @@ Estes são os aventureiros que responderam à [[index|Convocação]].
 
 | Herói | Função na guilda | Lendas conquistadas |
 | --- | --- | --- |
-| Carlos Eduardo | Arauto (organiza as Eras e guarda as Crônicas) | 0 |
+| Carlos | Arauto (organiza as Eras e guarda as Crônicas) | 0 |
 | Vitor | Mestre do Portal (mantém o servidor) | 0 |
-| *a revelar* | | 0 |
-| *a revelar* | | 0 |
-| *a revelar* | | 0 |
+| Caique | | 0 |
+| Rafa | | 0 |
+| Lucas | | 0 |
 
 ## Emblema e lema
 

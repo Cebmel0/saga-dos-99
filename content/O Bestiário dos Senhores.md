@@ -12,13 +12,13 @@ Para as primeiras Eras, enquanto a guilda aprende a jogar junta.
 
 - Eddga
 - Maya
-- Flor do Luar
-- Herói Orc
+- Moonlight Flower
+- Orc Hero
 - Phreeoni
-- Besouro-Ladrão Dourado
+- Golden Thief Bug
 - Drake
-- Osíris
-- Faraó
+- Osiris
+- Pharaoh
 - Doppelganger
 - Baphomet
 
@@ -26,10 +26,10 @@ Para as primeiras Eras, enquanto a guilda aprende a jogar junta.
 
 Quando a party já tiver ritmo e equipamento.
 
-- Senhor das Trevas
-- General Tartaruga
-- Senhor dos Mortos
-- Cavaleiro da Tempestade
+- Dark Lord
+- Turtle General
+- Lord of the Dead
+- Stormy Knight
 - Atroce
 - Tao Gunka
 
@@ -39,9 +39,9 @@ Para as Eras finais, ou para os mais corajosos.
 
 - Detardeurus
 - Ifrit
-- Valquíria Randgris
-- Belzebu
-- Memória de Thanatos
+- Valkyrie Randgris
+- Beelzebub
+- Memory of Thanatos
 
 ---
 
