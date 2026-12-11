@@ -2,6 +2,8 @@
 title: A Convocação
 ---
 
+![[banner.svg]]
+
 > Cinco aventureiros. Um mundo que só abre suas portas uma vez a cada Era. Uma jornada que não termina enquanto houver uma classe sem lenda.
 
 Aventureiro,

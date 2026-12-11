@@ -2,6 +2,8 @@
 title: A Guilda
 ---
 
+![[emblema.svg|300]]
+
 > Cinco nomes. Uma promessa.
 
 Estes são os aventureiros que responderam à [[index|Convocação]].

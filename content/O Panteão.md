@@ -2,6 +2,8 @@
 title: O Panteão
 ---
 
+![[brasao-panteao.svg|110]]
+
 > Cada classe que chega ao 99 e derruba um Senhor ganha seu lugar aqui. Para sempre.
 
 Legenda: ⚔️ lenda conquistada · 🕯️ aguardando seu herói

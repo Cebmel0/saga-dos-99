@@ -2,6 +2,8 @@
 title: O Códex
 ---
 
+![[brasao-codex.svg|110]]
+
 > As leis são poucas. Por isso mesmo, não se discutem no meio da Era.
 
 ## Das Eras

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-110 -110 220 220" width="220" height="220" role="img" aria-label="Brasão: O Panteão">
+<defs><linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe3a2"/><stop offset="1" stop-color="#b47f33"/></linearGradient></defs>
+<circle r="100" fill="#17151a" stroke="url(#gold)" stroke-width="3"/>
+<circle r="86" fill="none" stroke="#d6a24c" stroke-width="1" opacity=".45" stroke-dasharray="2 6"/>
+<g fill="none" stroke="url(#gold)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" transform="scale(1.4)"><path d="M-36,-16 L0,-36 L36,-16 Z"/><path d="M-30,-10 L-30,26 M-12,-10 L-12,26 M12,-10 L12,26 M30,-10 L30,26"/><path d="M-38,32 L38,32"/></g>
+</svg>

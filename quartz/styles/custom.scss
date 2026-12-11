@@ -49,3 +49,16 @@ hr {
   border: none;
   border-top: 1px solid var(--lightgray);
 }
+
+// Artes
+article img[src*="brasao-"],
+article img[src*="emblema"] {
+  display: block;
+  margin: 0 auto 1rem;
+}
+
+article img[src*="banner"] {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}

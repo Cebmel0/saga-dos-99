@@ -2,6 +2,8 @@
 title: O Bestiário dos Senhores
 ---
 
+![[brasao-bestiario.svg|110]]
+
 > Todo Senhor de Rune-Midgard espera por uma party. Alguns esperam há muito tempo.
 
 Antes de cada Era, a guilda escolhe o Senhor que vai encerrá-la. A sugestão é avançar de Ordem conforme a guilda ganha experiência, mas a escolha final é sempre da guilda.
