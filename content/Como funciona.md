@@ -1,0 +1,48 @@
+---
+title: Como funciona
+---
+
+**A Saga dos 99 é uma campanha de Ragnarok Online entre cinco amigos.** Rodamos um servidor próprio, em pré-renewal (o Ragnarok clássico, com teto no nível 99), que só fica aberto nos dias de encontro. A meta de longo prazo é zerar o jogo com todas as classes.
+
+## Por que fazer isso
+
+- **Juntar a galera.** O jogo é a desculpa para marcar encontros regulares, presenciais ou a distância.
+- **Jogar com classes que nunca jogamos.** Como nenhuma classe pode se repetir, cada um acaba experimentando o jogo de um jeito novo.
+- **Ter um objetivo que dura anos.** Com mais de 30 classes para zerar, o projeto tem fôlego para muitos encontros.
+
+## Os encontros
+
+- Cada encontro é uma **LAN party**. Pode ser na casa de alguém ou online, cada um no seu PC, conectado por uma rede privada (Tailscale).
+- O servidor só abre durante os encontros. Fora deles, ninguém joga, então ninguém fica para trás.
+- A ideia é um encontro por semestre, com espaço para ajustar conforme a agenda do grupo.
+
+## A mecânica: runs no estilo roguelike
+
+Cada encontro é uma **run**, e o projeto pega emprestada a estrutura dos jogos roguelike:
+
+| Ideia roguelike | Como funciona aqui |
+| --- | --- |
+| Cada run começa do zero | Todo mundo cria um personagem novo, no nível 1 |
+| Objetivo claro por run | Chegar ao 99 e derrotar o boss escolhido para aquela run |
+| Falhar tem consequência | Se a party inteira morrer no boss, a run não conta |
+| Progressão entre runs | Ao fim da run, cada jogador guarda **um item** para o personagem da próxima |
+| Conteúdo que vai sendo desbloqueado | Classes já zeradas saem da lista; as transclasses só liberam depois de zerar as classes básicas |
+
+O resultado é um ciclo curto e intenso (uma run por encontro), com uma progressão lenta que acompanha o grupo ao longo dos anos.
+
+## Regras resumidas
+
+1. Personagem novo a cada run.
+2. Cada jogador escolhe uma classe que ainda não foi zerada.
+3. A run termina quando a party chega ao 99 e derrota o boss.
+4. Cada jogador leva um item para a run seguinte (cartas de MVP não contam).
+5. O servidor roda com rates aceleradas (ponto de partida: 50x de EXP), para que a run caiba em um encontro. O valor será ajustado depois da primeira run.
+
+As regras completas, com o tom da campanha, estão em [[O Códex]]. O andamento das classes fica em [[O Panteão]].
+
+## O que você precisa para jogar
+
+- Um PC com Windows.
+- A pasta do jogo, que o grupo manda pronta.
+- O Tailscale instalado, para os encontros a distância.
+- Disponibilidade para o dia do encontro.

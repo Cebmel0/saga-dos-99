@@ -24,6 +24,7 @@ E o portal se fecha até a próxima Era.
 
 ## O que você precisa saber
 
+- [[Como funciona]]: a ideia explicada sem fantasia, em cinco minutos.
 - [[O Códex]]: as leis da guilda. Curtas e inegociáveis.
 - [[O Panteão]]: todas as classes de Rune-Midgard e quais já viraram lenda.
 - [[O Relicário]]: os itens que atravessaram as Eras.
