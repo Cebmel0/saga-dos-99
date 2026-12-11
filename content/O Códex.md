@@ -38,10 +38,17 @@ title: O Códex
 16. **Quem chegar primeiro, leva.** Não há limite de compras, e a carta vendida não volta naquela Era.
 17. **Cartas de Senhores não estão à venda.** Nem por todo o zeny de Rune-Midgard.
 
+## Dos itens divinos
+
+18. **Os quatro Selos Divinos se rompem pelo esforço de muitas Eras.** Cada herói pode romper cada selo uma única vez; os selos lembram de todos os que vieram antes.
+19. **A forja consome os selos.** Quando o anão forja um item divino, os quatro selos se fecham de novo, e o próximo exige um ciclo inteiro.
+20. **Item divino não tem privilégio.** Ele só atravessa a Era se for a relíquia escolhida por seu dono.
+21. **Sem líder, sem forja.** A cada Era, a guilda precisa ser refundada, e só o seu líder é atendido pelo anão.
+
 ## Do servidor
 
-18. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para entregar as relíquias e preparar a Era.
-19. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
+22. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para entregar as relíquias e preparar a Era.
+23. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
 
 ---
 

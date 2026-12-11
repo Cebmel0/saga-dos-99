@@ -28,6 +28,7 @@ Cada encontro é uma **run**, e o projeto pega emprestada a estrutura dos jogos 
 | Progressão entre runs | Ao fim da run, cada jogador guarda **um item** para o personagem da próxima |
 | Moeda que atravessa as runs | Ao fim da run, o zeny vai para um cofre coletivo (perde 30% por run); na seguinte, cada um saca até 1/5 |
 | Mapa que vai sendo revelado | Não há teleporte livre: a Kafra só leva a cidades, campos e entradas de masmorra que alguém do grupo já visitou, em qualquer run |
+| Objetivo de longo prazo | As quests dos Selos Divinos somam o progresso de todas as runs; quando os quatro selos caem, o líder da guilda forja um item divino |
 | Loja entre runs | Um mercador vende cartas das espécies mais caçadas na run anterior |
 | Conteúdo que vai sendo desbloqueado | Classes já zeradas saem da lista; as transclasses só liberam depois de zerar as classes básicas |
 

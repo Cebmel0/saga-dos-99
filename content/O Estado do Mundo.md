@@ -18,6 +18,17 @@ Esta página é atualizada depois de cada Era, a partir dos registros do servido
 
 *O Mercador de Cartas chega na Era II, trazendo o que vocês caçarem na Era I.*
 
+## Os Selos Divinos
+
+Cada selo se rompe quando cinco heróis completam sua prova.
+
+| Selo | Item | Provas cumpridas |
+| --- | --- | --- |
+| Sleipnir | Calçado | 0 de 5 |
+| Megingjard | Cinto | 0 de 5 |
+| Brisingamen | Colar | 0 de 5 |
+| Mjolnir | Martelo | 0 de 5 |
+
 ## Caminhos abertos
 
 *Nenhum. Rune-Midgard inteira ainda está por descobrir.*
