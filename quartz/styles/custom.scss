@@ -1,10 +1,8 @@
 @use "./variables.scss" as *;
 
-// Pergaminho: textura sutil e títulos em capitais de inscrição
-body {
-  background-image: radial-gradient(ellipse at top, rgba(255, 248, 225, 0.55), transparent 60%),
-    radial-gradient(ellipse at bottom, rgba(120, 85, 40, 0.08), transparent 70%);
-  background-attachment: fixed;
+// Escuro sóbrio: fundo liso, dourado só nos detalhes
+:root {
+  color-scheme: dark;
 }
 
 h1,
@@ -18,7 +16,6 @@ article h1 {
   text-align: center;
 }
 
-// Linha ornamental sob os títulos de seção
 article h2 {
   border-bottom: 1px solid var(--lightgray);
   padding-bottom: 0.3rem;
@@ -30,12 +27,11 @@ article li {
   line-height: 1.7;
 }
 
-// Selo de cera para citações (o lema da guilda)
 article blockquote:not(.callout) {
-  border-left: 3px solid var(--secondary);
+  border-left: 2px solid var(--secondary);
   font-style: italic;
-  background: var(--highlight);
-  padding: 0.4rem 1rem;
+  color: var(--darkgray);
+  padding: 0.2rem 1rem;
 }
 
 article table {
@@ -46,15 +42,10 @@ article table {
 article th {
   font-family: var(--headerFont);
   letter-spacing: 0.05em;
+  color: var(--secondary);
 }
 
 hr {
   border: none;
-  text-align: center;
-  overflow: visible;
-  &::after {
-    content: "✦ ✦ ✦";
-    color: var(--tertiary);
-    letter-spacing: 0.6em;
-  }
+  border-top: 1px solid var(--lightgray);
 }
