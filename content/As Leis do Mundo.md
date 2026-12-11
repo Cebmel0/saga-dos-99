@@ -38,6 +38,12 @@ Os Senhores do [[O Bestiário dos Senhores|Bestiário]] não esperam parados. A 
 
 *Adiar o confronto tem preço.*
 
+## A Lei dos Caminhos
+
+Nenhum portal leva a um lugar onde ninguém da guilda pisou. O primeiro herói a chegar a uma cidade, a um campo ou à entrada de uma masmorra abre o caminho, e as Kafras passam a levar até lá. O caminho aberto não se fecha: vale para a Era em curso e para todas as seguintes.
+
+*Cada Era começa onde a anterior parou de andar.*
+
 ## A Lei dos Presságios
 
 No início de cada Era, um presságio é sorteado e marca a jornada: colheita farta, fome de batalha, maré de sorte, mundo hostil, a noite em que os Nêmesis vingados se erguem de novo, ou a escassez.

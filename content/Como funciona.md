@@ -27,6 +27,7 @@ Cada encontro é uma **run**, e o projeto pega emprestada a estrutura dos jogos 
 | Falhar tem consequência | Se a party inteira morrer no boss, a run não conta |
 | Progressão entre runs | Ao fim da run, cada jogador guarda **um item** para o personagem da próxima |
 | Moeda que atravessa as runs | Ao fim da run, o zeny vai para um cofre coletivo (perde 30% por run); na seguinte, cada um saca até 1/5 |
+| Mapa que vai sendo revelado | Não há teleporte livre: a Kafra só leva a cidades, campos e entradas de masmorra que alguém do grupo já visitou, em qualquer run |
 | Loja entre runs | Um mercador vende cartas das espécies mais caçadas na run anterior |
 | Conteúdo que vai sendo desbloqueado | Classes já zeradas saem da lista; as transclasses só liberam depois de zerar as classes básicas |
 
@@ -42,6 +43,7 @@ O servidor guarda o que acontece em cada run e muda o mundo para a run seguinte:
 - Cada morte deixa uma lápide no local.
 - Boss nunca enfrentado fica mais forte a cada run.
 - Cada run sorteia um modificador (mais EXP, mais drop, mais monstros etc.).
+- O teleporte só leva a lugares que o grupo já visitou, e os caminhos abertos valem para as runs seguintes.
 
 Detalhes em [[As Leis do Mundo]]. O retrato atualizado fica em [[O Estado do Mundo]].
 
