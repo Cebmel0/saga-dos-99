@@ -22,8 +22,8 @@ title: O Códex
 ## Das relíquias
 
 8. **Uma relíquia por herói.** Ao fim da Era, cada um escolhe um equipamento que dropou ou comprou durante a jornada.
-9. **A relíquia passa adiante.** Ela é entregue ao personagem que o mesmo jogador criar na Era seguinte e fica registrada no [[O Relicário|Relicário]].
-10. **Cartas de MVP não atravessam Eras.** Nem como relíquia, nem pelo cofre. O poder precisa ser reconquistado.
+9. **A relíquia passa adiante intacta.** O Guardião das Relíquias a recebe depois da vitória e a entrega ao próximo herói do mesmo jogador, com refino e cartas encaixadas. Ela fica registrada no [[O Relicário|Relicário]].
+10. **Carta de MVP só atravessa encaixada.** Solta, não passa nem pelo cofre. Encaixada na relíquia, segue junto com ela.
 
 ## Do cofre
 
@@ -48,7 +48,7 @@ title: O Códex
 
 ## Do servidor
 
-23. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para entregar as relíquias e preparar a Era.
+23. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
 24. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
 
 ---
