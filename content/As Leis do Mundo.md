@@ -1,0 +1,47 @@
+---
+title: As Leis do Mundo
+---
+
+> Rune-Midgard não é um cenário. Ela respira, sangra, esquece e se vinga. Cada Era deixa cicatrizes na seguinte.
+
+O [[O Códex|Códex]] rege a guilda. Estas leis regem o mundo. Ninguém as cumpre: elas simplesmente acontecem.
+
+## A Lei da Caça
+
+Toda criatura abatida faz falta. Se a guilda devastar um campo numa Era, ele abrirá esvaziado na seguinte, e a vida leva tempo para voltar.
+
+*Quem caça demais num só lugar encontra, na próxima Era, um campo silencioso.*
+
+## A Lei do Abandono
+
+Onde ninguém pisa, os monstros procriam. Um mapa esquecido fica mais cheio a cada Era. Depois de três Eras de abandono, surge ali um **Líder**, que comanda a área até ser derrubado.
+
+*O mundo não espera por vocês.*
+
+## A Lei da Cadeia
+
+Predadores e presas se equilibram. Extermine os caçadores de um campo e as presas tomarão conta. Extermine as presas e os caçadores migrarão para os mapas vizinhos, famintos.
+
+## A Lei do Nêmesis
+
+O monstro que derrubar um herói não volta a ser um monstro qualquer. Ele ganha um nome (o **Nêmesis** daquele herói) e retorna nas Eras seguintes, mais forte a cada vítima, até que alguém o vingue.
+
+*Toda queda deixa uma dívida.*
+
+## A Lei da Memória
+
+Onde um herói tombou, ergue-se uma lápide com seu nome, sua classe e a Era de sua queda. Os túmulos se acumulam. Rune-Midgard lembra de cada um.
+
+## A Lei dos Senhores
+
+Os Senhores do [[O Bestiário dos Senhores|Bestiário]] não esperam parados. A cada Era em que ninguém os enfrenta, crescem em poder. Um Senhor derrotado some na Era seguinte, e suas tropas ficam sem comando.
+
+*Adiar o confronto tem preço.*
+
+## A Lei dos Presságios
+
+No início de cada Era, um presságio é sorteado e marca a jornada: colheita farta, fome de batalha, maré de sorte, mundo hostil, a noite em que os Nêmesis vingados se erguem de novo, ou a escassez.
+
+---
+
+O estado atual do mundo, Era após Era, fica registrado em [[O Estado do Mundo]].

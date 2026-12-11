@@ -28,6 +28,8 @@ E o portal se fecha até a próxima Era.
 
 - [[Como funciona]]: a ideia explicada sem fantasia, em cinco minutos.
 - [[O Códex]]: as leis da guilda. Curtas e inegociáveis.
+- [[As Leis do Mundo]]: como Rune-Midgard reage ao que vocês fazem.
+- [[O Estado do Mundo]]: as cicatrizes de cada Era.
 - [[O Panteão]]: todas as classes de Rune-Midgard e quais já viraram lenda.
 - [[O Relicário]]: os itens que atravessaram as Eras.
 - [[O Bestiário dos Senhores]]: os bosses que aguardam por nós.

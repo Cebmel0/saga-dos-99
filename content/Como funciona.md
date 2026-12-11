@@ -30,6 +30,19 @@ Cada encontro é uma **run**, e o projeto pega emprestada a estrutura dos jogos 
 
 O resultado é um ciclo curto e intenso (uma run por encontro), com uma progressão lenta que acompanha o grupo ao longo dos anos.
 
+## O mundo reage às escolhas
+
+O servidor guarda o que acontece em cada run e muda o mundo para a run seguinte:
+
+- Mapa muito caçado abre com menos monstros na run seguinte e se recupera aos poucos.
+- Mapa abandonado fica mais cheio e, com o tempo, ganha um mini-boss.
+- O monstro que matar um jogador volta nas runs seguintes como um mini-boss com nome, até alguém derrotá-lo.
+- Cada morte deixa uma lápide no local.
+- Boss nunca enfrentado fica mais forte a cada run.
+- Cada run sorteia um modificador (mais EXP, mais drop, mais monstros etc.).
+
+Detalhes em [[As Leis do Mundo]]. O retrato atualizado fica em [[O Estado do Mundo]].
+
 ## Regras resumidas
 
 1. Personagem novo a cada run.
