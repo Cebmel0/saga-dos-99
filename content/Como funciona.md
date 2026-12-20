@@ -61,7 +61,7 @@ Detalhes em [[As Leis do Mundo]]. O retrato atualizado fica em [[O Estado do Mun
 4. Cada jogador leva um equipamento para a run seguinte, com refino e cartas encaixadas (inclusive de MVP). Consumíveis, materiais e cartas soltas (menos as de MVP) vão para o cofre da guilda.
 5. O servidor roda com rates aceleradas (ponto de partida: 50x de EXP), para que a run caiba em um encontro. O valor será ajustado depois da primeira run.
 6. As classes têm um rebalanceamento próprio: várias habilidades conjuram mais rápido, duram mais ou causam mais dano que no Ragnarok original, para deixar todas as classes viáveis num grupo de cinco. A primeira leva vale desde a Era I; novas levas entram entre as Eras.
-7. Refino não quebra equipamento. Se a tentativa falhar, perde-se só o minério e o zeny; o item fica com o mesmo refino e as mesmas cartas.
+7. Refino não quebra equipamento. Até +5 a chance de acerto é 100%; de +6 em diante, 50%. Se a tentativa falhar, perde-se só o minério e o zeny; o item fica com o mesmo refino e as mesmas cartas.
 8. Para conquistar um campo ou entrada de masmorra, abata tantos monstros quanto o mapa tem e derrote o Chefe do Território que aparece (HP x5, dano x2, drops melhores). Na entrada, o Marco do Assentamento vende os estágios: Acampamento por 30.000 z (poções, asas e flechas), Posto por mais 80.000 z (Kafra) e Vila por mais 200.000 z (curandeiro e utilidades). O assentamento continua nas runs seguintes.
 9. Comodidades para a run caber no encontro: reset de atributos e habilidades grátis até o nível 40, remoção de cartas sem falha (por zeny), armazém da guilda que dura só a run, gemas e flechas à venda perto da Mestra das Classes, peso base dobrado e metade da perda de EXP ao morrer.
 
