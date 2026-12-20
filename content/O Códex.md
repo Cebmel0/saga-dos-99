@@ -48,10 +48,15 @@ title: O Códex
 23. **Item divino não tem privilégio.** Ele só atravessa a Era se for a relíquia escolhida por seu dono.
 24. **Sem líder, sem forja.** A cada Era, a guilda precisa ser refundada, e só o seu líder é atendido pelo anão.
 
+## Dos territórios
+
+25. **Território se conquista com sangue.** Num campo ou entrada de masmorra já descoberta, a guilda abate tantos monstros quanto o lugar abriga. Então surge o Chefe do Território, mais forte e mais rico que seus iguais, e quem o derruba toma o mapa para a guilda. Derrubar o Líder de uma terra abandonada também a conquista.
+26. **O assentamento se ergue com zeny e não cai.** No Marco do Assentamento, na entrada do mapa, qualquer herói paga para erguer um Acampamento (30.000 z), depois um Posto (80.000 z) e por fim uma Vila (200.000 z). O que foi erguido continua de pé nas Eras seguintes.
+
 ## Do servidor
 
-25. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
-26. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
+27. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
+28. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
 
 ---
 

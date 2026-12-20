@@ -30,6 +30,7 @@ Cada encontro é uma **run**, e o projeto pega emprestada a estrutura dos jogos 
 | Progressão entre runs | Ao fim da run, cada jogador guarda **um equipamento** para o personagem da próxima; consumíveis, materiais e cartas vão para um cofre coletivo |
 | Moeda que atravessa as runs | Ao fim da run, o zeny vai para um cofre coletivo (perde 30% por run); na seguinte, cada um saca até 1/5 |
 | Mapa que vai sendo revelado | Não há teleporte livre: a Kafra só leva a cidades, campos e entradas de masmorra que alguém do grupo já visitou, em qualquer run |
+| Base que vai sendo construída | Campo ou entrada de masmorra limpo e com o Chefe do Território derrotado vira território da guilda; na entrada, o grupo paga para montar um assentamento com vendedor de poções, Kafra, curandeiro e vendedor de utilidades, que continua nas runs seguintes |
 | Objetivo de longo prazo | As quests dos Selos Divinos somam o progresso de todas as runs; quando os quatro selos caem, o líder da guilda forja um item divino |
 | Loja entre runs | Um mercador vende cartas das espécies mais caçadas na run anterior |
 | Conteúdo que vai sendo desbloqueado | A classe que você zerou sai da sua lista (os outros ainda podem jogá-la); as transclasses só liberam depois que o grupo zerar todas as classes básicas |
@@ -47,6 +48,7 @@ O servidor guarda o que acontece em cada run e muda o mundo para a run seguinte:
 - Boss nunca enfrentado fica mais forte a cada run.
 - Cada run sorteia um modificador (mais EXP, mais drop, mais monstros etc.). A primeira run não tem modificador: é o test drive.
 - O teleporte só leva a lugares que o grupo já visitou, e os caminhos abertos valem para as runs seguintes.
+- Mapa conquistado vira território da guilda e pode ganhar um assentamento na entrada. Use `@territorio` no jogo para ver quantos abates faltam no mapa.
 
 Detalhes em [[As Leis do Mundo]]. O retrato atualizado fica em [[O Estado do Mundo]].
 
@@ -59,6 +61,7 @@ Detalhes em [[As Leis do Mundo]]. O retrato atualizado fica em [[O Estado do Mun
 5. O servidor roda com rates aceleradas (ponto de partida: 50x de EXP), para que a run caiba em um encontro. O valor será ajustado depois da primeira run.
 6. As classes têm um rebalanceamento próprio: várias habilidades conjuram mais rápido, duram mais ou causam mais dano que no Ragnarok original, para deixar todas as classes viáveis num grupo de cinco. A primeira leva vale desde a Era I; novas levas entram entre as Eras.
 7. Refino não quebra equipamento. Se a tentativa falhar, perde-se só o minério e o zeny; o item fica com o mesmo refino e as mesmas cartas.
+8. Para conquistar um campo ou entrada de masmorra, abata tantos monstros quanto o mapa tem e derrote o Chefe do Território que aparece (HP x5, dano x2, drops melhores). Na entrada, o Marco do Assentamento vende os estágios: Acampamento por 30.000 z (poções, asas e flechas), Posto por mais 80.000 z (Kafra) e Vila por mais 200.000 z (curandeiro e utilidades). O assentamento continua nas runs seguintes.
 
 As regras completas, com o tom da campanha, estão em [[O Códex]]. O andamento das classes fica em [[O Panteão]].
 
