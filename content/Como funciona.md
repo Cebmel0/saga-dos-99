@@ -56,6 +56,7 @@ Detalhes em [[As Leis do Mundo]]. O retrato atualizado fica em [[O Estado do Mun
 3. A run termina quando a party chega ao 99 e derrota o boss.
 4. Cada jogador leva um equipamento para a run seguinte, com refino e cartas encaixadas (inclusive de MVP). Consumíveis, materiais e cartas soltas (menos as de MVP) vão para o cofre da guilda.
 5. O servidor roda com rates aceleradas (ponto de partida: 50x de EXP), para que a run caiba em um encontro. O valor será ajustado depois da primeira run.
+6. As classes têm um rebalanceamento próprio: várias habilidades conjuram mais rápido, duram mais ou causam mais dano que no Ragnarok original, para deixar todas as classes viáveis num grupo de cinco. A primeira leva vale desde a Era I; novas levas entram entre as Eras.
 
 As regras completas, com o tom da campanha, estão em [[O Códex]]. O andamento das classes fica em [[O Panteão]].
 

@@ -18,38 +18,39 @@ title: O Códex
 5. **Nenhuma classe se repete.** Uma classe zerada vira lenda no [[O Panteão|Panteão]] e não pode ser escolhida de novo.
 6. **A escolha é feita por sorteio de ordem.** No início de cada Era, sorteia-se a ordem e cada herói escolhe sua classe entre as que ainda não viraram lenda. A Mestra das Classes, na praça de Prontera, concede a primeira classe no nível de classe 10 e a segunda no nível de classe 40, sem provas, e fecha o caminho das classes que já viraram lenda.
 7. **Os Círculos se abrem em sequência.** As classes transcendentais só são liberadas quando o Primeiro Círculo estiver completo.
+8. **As artes das classes foram reforjadas.** Muitas habilidades conjuram mais rápido, duram mais ou golpeiam mais forte do que nos registros antigos de Rune-Midgard. A lista completa fica com o Arauto e cresce entre as Eras.
 
 ## Das relíquias
 
-8. **Uma relíquia por herói.** Ao fim da Era, cada um escolhe um equipamento que dropou ou comprou durante a jornada.
-9. **A relíquia passa adiante intacta.** O Guardião das Relíquias a recebe depois da vitória e a entrega ao próximo herói do mesmo jogador, com refino e cartas encaixadas. Ela fica registrada no [[O Relicário|Relicário]].
-10. **Carta de MVP só atravessa encaixada.** Solta, não passa nem pelo cofre. Encaixada na relíquia, segue junto com ela.
+9. **Uma relíquia por herói.** Ao fim da Era, cada um escolhe um equipamento que dropou ou comprou durante a jornada.
+10. **A relíquia passa adiante intacta.** O Guardião das Relíquias a recebe depois da vitória e a entrega ao próximo herói do mesmo jogador, com refino e cartas encaixadas. Ela fica registrada no [[O Relicário|Relicário]].
+11. **Carta de MVP só atravessa encaixada.** Solta, não passa nem pelo cofre. Encaixada na relíquia, segue junto com ela.
 
 ## Do cofre
 
-11. **O cofre é da guilda, não de um herói.** O Tesoureiro da Guilda guarda o zeny que atravessa as Eras.
-12. **Só se deposita depois da vitória.** O cofre só aceita depósitos quando o Senhor da Era cai.
-13. **O portal cobra pedágio.** A cada travessia de Era, o cofre perde 30% do zeny que guarda. Os itens atravessam inteiros.
-14. **A partilha é igual.** No início de cada Era, cada herói pode sacar até um quinto do cofre. O que não for sacado continua guardado.
-15. **O cofre também guarda o que não se veste.** Consumíveis, materiais e cartas vão para o cofre da guilda, sem pedágio, e qualquer herói pode retirá-los. Equipamento só atravessa a Era como relíquia. O que não for guardado se perde com a Era.
+12. **O cofre é da guilda, não de um herói.** O Tesoureiro da Guilda guarda o zeny que atravessa as Eras.
+13. **Só se deposita depois da vitória.** O cofre só aceita depósitos quando o Senhor da Era cai.
+14. **O portal cobra pedágio.** A cada travessia de Era, o cofre perde 30% do zeny que guarda. Os itens atravessam inteiros.
+15. **A partilha é igual.** No início de cada Era, cada herói pode sacar até um quinto do cofre. O que não for sacado continua guardado.
+16. **O cofre também guarda o que não se veste.** Consumíveis, materiais e cartas vão para o cofre da guilda, sem pedágio, e qualquer herói pode retirá-los. Equipamento só atravessa a Era como relíquia. O que não for guardado se perde com a Era.
 
 ## Do mercador
 
-16. **O Mercador de Cartas vende o que vocês caçaram.** A cada Era, ele traz cartas das criaturas mais abatidas na Era anterior, uma de cada, por zeny.
-17. **Quem chegar primeiro, leva.** Não há limite de compras, e a carta vendida não volta naquela Era.
-18. **Cartas de Senhores não estão à venda.** Nem por todo o zeny de Rune-Midgard.
+17. **O Mercador de Cartas vende o que vocês caçaram.** A cada Era, ele traz cartas das criaturas mais abatidas na Era anterior, uma de cada, por zeny.
+18. **Quem chegar primeiro, leva.** Não há limite de compras, e a carta vendida não volta naquela Era.
+19. **Cartas de Senhores não estão à venda.** Nem por todo o zeny de Rune-Midgard.
 
 ## Dos itens divinos
 
-19. **Os quatro Selos Divinos se rompem pelo esforço de muitas Eras.** Cada herói pode romper cada selo uma única vez; os selos lembram de todos os que vieram antes.
-20. **A forja consome os selos.** Quando o anão forja um item divino, os quatro selos se fecham de novo, e o próximo exige um ciclo inteiro.
-21. **Item divino não tem privilégio.** Ele só atravessa a Era se for a relíquia escolhida por seu dono.
-22. **Sem líder, sem forja.** A cada Era, a guilda precisa ser refundada, e só o seu líder é atendido pelo anão.
+20. **Os quatro Selos Divinos se rompem pelo esforço de muitas Eras.** Cada herói pode romper cada selo uma única vez; os selos lembram de todos os que vieram antes.
+21. **A forja consome os selos.** Quando o anão forja um item divino, os quatro selos se fecham de novo, e o próximo exige um ciclo inteiro.
+22. **Item divino não tem privilégio.** Ele só atravessa a Era se for a relíquia escolhida por seu dono.
+23. **Sem líder, sem forja.** A cada Era, a guilda precisa ser refundada, e só o seu líder é atendido pelo anão.
 
 ## Do servidor
 
-23. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
-24. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
+24. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
+25. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
 
 ---
 
