@@ -48,10 +48,20 @@ title: O Códex
 23. **Item divino não tem privilégio.** Ele só atravessa a Era se for a relíquia escolhida por seu dono.
 24. **Sem líder, sem forja.** A cada Era, a guilda precisa ser refundada, e só o seu líder é atendido pelo anão.
 
+## Das comodidades
+
+25. **Quem errou o caminho pode refazê-lo.** Até o nível 40, a Preceptora das Classes, na praça de Prontera, refaz atributos e habilidades sem cobrar nada. Depois disso, o caminho está traçado.
+26. **Carta nenhuma se perde no desencaixe.** O Artífice das Cartas tira as cartas de um equipamento por zeny, sem falha. O equipamento e as cartas saem inteiros.
+27. **A guilda tem arcas para a Era.** As Arcas da Guilda guardam o que for de todos durante a Era, para dividir o saque sem trocas ao vivo. Na travessia, ficam vazias.
+28. **O Provedor da Guilda não depende da sorte.** Gemas, flechas, água benta e frascos estão à venda ao lado da Mestra das Classes, pelo preço de sempre.
+29. **O herói carrega mais.** Em Rune-Midgard, cada herói aguenta o dobro do peso dos registros antigos.
+30. **A morte cobra menos experiência.** Quem tomba perde metade da experiência dos registros antigos. O nêmesis e o túmulo já guardam a lembrança da queda.
+31. **Caminho conquistado não se fecha.** Quando um herói cumpre a prova que abre uma masmorra guardada, como a Mansão de Kiel Hyre, a Torre de Thanatos ou a Abadia Profanada, a entrada fica aberta para toda a guilda, nesta Era e nas seguintes.
+
 ## Do servidor
 
-25. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
-26. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
+32. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
+33. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
 
 ---
 
