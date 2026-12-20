@@ -6,6 +6,8 @@ title: O Panteão
 
 > Cada classe que chega ao 99 e derruba um Senhor ganha seu lugar aqui. Para sempre.
 
+Uma classe pode ter mais de um herói: cada jogador zera cada classe uma única vez, mas outro jogador pode zerá-la de novo numa Era seguinte. A Era registrada é a da primeira lenda.
+
 Legenda: ⚔️ lenda conquistada · 🕯️ aguardando seu herói
 
 ## Primeiro Círculo: as classes de Rune-Midgard
