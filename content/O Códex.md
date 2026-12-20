@@ -25,7 +25,7 @@ title: O Códex
 9. **Uma relíquia por herói.** Ao fim da Era, cada um escolhe um equipamento que dropou ou comprou durante a jornada.
 10. **A relíquia passa adiante intacta.** O Guardião das Relíquias a recebe depois da vitória e a entrega ao próximo herói do mesmo jogador, com refino e cartas encaixadas. Ela fica registrada no [[O Relicário|Relicário]].
 11. **Carta de MVP só atravessa encaixada.** Solta, não passa nem pelo cofre. Encaixada na relíquia, segue junto com ela.
-12. **O martelo nunca quebra o equipamento.** Em Rune-Midgard, o martelo que erra custa só o minério e o zeny. O equipamento continua inteiro, com o refino que tinha e as cartas encaixadas.
+12. **O martelo nunca quebra o equipamento.** Até o +5, o martelo nunca erra; do +6 em diante, acerta uma vez em duas. Quando erra, custa só o minério e o zeny. O equipamento continua inteiro, com o refino que tinha e as cartas encaixadas.
 
 ## Do cofre
 
