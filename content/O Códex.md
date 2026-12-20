@@ -9,14 +9,14 @@ title: O Códex
 ## Das Eras
 
 1. **Uma Era por portal.** O servidor só abre nas LANs da guilda. Fora delas, Rune-Midgard dorme.
-2. **Todos nascem do zero.** Cada Era começa com personagens novos, no nível 1.
+2. **Todos nascem do zero.** Cada Era começa com personagens novos, que despertam na praça central de Prontera como Aprendizes de nível 10.
 3. **Zerar é chegar ao 99 e derrubar o Senhor da Era.** O boss é escolhido pela guilda antes do portal abrir, a partir do [[O Bestiário dos Senhores|Bestiário]].
 4. **A Era termina quando o Senhor cai.** Se a party inteira tombar diante dele, a Era não conta.
 
 ## Das classes
 
 5. **Nenhuma classe se repete.** Uma classe zerada vira lenda no [[O Panteão|Panteão]] e não pode ser escolhida de novo.
-6. **A escolha é feita por sorteio de ordem.** No início de cada Era, sorteia-se a ordem e cada herói escolhe sua classe entre as que ainda não viraram lenda.
+6. **A escolha é feita por sorteio de ordem.** No início de cada Era, sorteia-se a ordem e cada herói escolhe sua classe entre as que ainda não viraram lenda. A Mestra das Classes, na praça de Prontera, concede a primeira classe no nível de classe 10 e a segunda no nível de classe 40, sem provas, e fecha o caminho das classes que já viraram lenda.
 7. **Os Círculos se abrem em sequência.** As classes transcendentais só são liberadas quando o Primeiro Círculo estiver completo.
 
 ## Das relíquias
