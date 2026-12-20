@@ -59,11 +59,12 @@ Detalhes em [[As Leis do Mundo]]. O retrato atualizado fica em [[O Estado do Mun
 2. Cada jogador escolhe uma classe que ele ainda não zerou. Se o Carlos zerou de Cavaleiro, o Rafa ainda pode ser Cavaleiro numa run seguinte. Na mesma run, cada classe só tem um jogador.
 3. A run termina quando a party chega ao 99 e derrota o boss.
 4. Cada jogador leva um equipamento para a run seguinte, com refino e cartas encaixadas (inclusive de MVP). Consumíveis, materiais e cartas soltas (menos as de MVP) vão para o cofre da guilda.
-5. O servidor roda com rates aceleradas (ponto de partida: 50x de EXP), para que a run caiba em um encontro. O valor será ajustado depois da primeira run.
+5. O servidor roda com rates aceleradas (ponto de partida: 50x de EXP e cartas em 100x, ou seja, uma carta comum cai em 1% dos abates), para que a run caiba em um encontro. O valor será ajustado depois da primeira run.
 6. As classes têm um rebalanceamento próprio: várias habilidades conjuram mais rápido, duram mais ou causam mais dano que no Ragnarok original, para deixar todas as classes viáveis num grupo de cinco. A primeira leva vale desde a Era I; novas levas entram entre as Eras.
 7. Refino não quebra equipamento. Até +5 a chance de acerto é 100%; de +6 em diante, 50%. Se a tentativa falhar, perde-se só o minério e o zeny; o item fica com o mesmo refino e as mesmas cartas.
 8. Para conquistar um campo ou entrada de masmorra, abata tantos monstros quanto o mapa tem e derrote o Chefe do Território que aparece (HP x5, dano x2, drops melhores). Na entrada, o Marco do Assentamento vende os estágios: Acampamento por 30.000 z (poções, asas e flechas), Posto por mais 80.000 z (Kafra) e Vila por mais 200.000 z (curandeiro e utilidades). O assentamento continua nas runs seguintes.
-9. Comodidades para a run caber no encontro: reset de atributos e habilidades grátis até o nível 40, remoção de cartas sem falha (por zeny), armazém da guilda que dura só a run, gemas e flechas à venda perto da Mestra das Classes, peso base dobrado e metade da perda de EXP ao morrer.
+9. Comodidades para a run caber no encontro: reset de atributos e habilidades grátis até o nível 40, remoção de cartas sem falha (por zeny), armazém da guilda que dura só a run, gemas e flechas à venda perto da Mestra das Classes, Kafra e loja de utilidades no centro da praça de Prontera, habilidades de quest das classes (platina) liberadas sem quest, peso base dobrado e metade da perda de EXP ao morrer.
+10. Ninguém precisa de um personagem só para forjar ou fazer poções: na praça de Prontera, o Ferreiro da Guilda forja armas (com elemento e Fragmentos de Estrela, se quiser) e o Alquimista da Guilda prepara poções, com 100% de êxito. Eles não vendem nada pronto: cobram os mesmos materiais do ofício (metais, pedras, martelo ou Mini Fornalha, ervas, frascos e Tigela de Mistura).
 
 As regras completas, com o tom da campanha, estão em [[O Códex]]. O andamento das classes fica em [[O Panteão]].
 
