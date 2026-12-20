@@ -23,6 +23,7 @@ Cada encontro é uma **run**, e o projeto pega emprestada a estrutura dos jogos 
 | Ideia roguelike | Como funciona aqui |
 | --- | --- |
 | Cada run começa do zero | Todo mundo cria um personagem novo, que já nasce em Prontera como Aprendiz nível 10/10; a Mestra das Classes, na praça, faz a primeira classe e depois a segunda (nível de classe 40), sem quest |
+| Equipamento inicial | Na loja de armaduras de Prontera, o Intendente da Guilda vende por 1z um kit básico com a arma da sua classe; o kit fica preso ao personagem e não pode ser vendido, trocado nem guardado para a próxima run |
 | Objetivo claro por run | Chegar ao 99 e derrotar o boss escolhido para aquela run |
 | Falhar tem consequência | Se a party inteira morrer no boss, a run não conta |
 | Progressão entre runs | Ao fim da run, cada jogador guarda **um equipamento** para o personagem da próxima; consumíveis, materiais e cartas vão para um cofre coletivo |
