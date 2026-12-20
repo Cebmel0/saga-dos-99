@@ -25,32 +25,33 @@ title: O Códex
 9. **Uma relíquia por herói.** Ao fim da Era, cada um escolhe um equipamento que dropou ou comprou durante a jornada.
 10. **A relíquia passa adiante intacta.** O Guardião das Relíquias a recebe depois da vitória e a entrega ao próximo herói do mesmo jogador, com refino e cartas encaixadas. Ela fica registrada no [[O Relicário|Relicário]].
 11. **Carta de MVP só atravessa encaixada.** Solta, não passa nem pelo cofre. Encaixada na relíquia, segue junto com ela.
+12. **O martelo nunca quebra o equipamento.** Em Rune-Midgard, o martelo que erra custa só o minério e o zeny. O equipamento continua inteiro, com o refino que tinha e as cartas encaixadas.
 
 ## Do cofre
 
-12. **O cofre é da guilda, não de um herói.** O Tesoureiro da Guilda guarda o zeny que atravessa as Eras.
-13. **Só se deposita depois da vitória.** O cofre só aceita depósitos quando o Senhor da Era cai.
-14. **O portal cobra pedágio.** A cada travessia de Era, o cofre perde 30% do zeny que guarda. Os itens atravessam inteiros.
-15. **A partilha é igual.** No início de cada Era, cada herói pode sacar até um quinto do cofre. O que não for sacado continua guardado.
-16. **O cofre também guarda o que não se veste.** Consumíveis, materiais e cartas vão para o cofre da guilda, sem pedágio, e qualquer herói pode retirá-los. Equipamento só atravessa a Era como relíquia. O que não for guardado se perde com a Era.
+13. **O cofre é da guilda, não de um herói.** O Tesoureiro da Guilda guarda o zeny que atravessa as Eras.
+14. **Só se deposita depois da vitória.** O cofre só aceita depósitos quando o Senhor da Era cai.
+15. **O portal cobra pedágio.** A cada travessia de Era, o cofre perde 30% do zeny que guarda. Os itens atravessam inteiros.
+16. **A partilha é igual.** No início de cada Era, cada herói pode sacar até um quinto do cofre. O que não for sacado continua guardado.
+17. **O cofre também guarda o que não se veste.** Consumíveis, materiais e cartas vão para o cofre da guilda, sem pedágio, e qualquer herói pode retirá-los. Equipamento só atravessa a Era como relíquia. O que não for guardado se perde com a Era.
 
 ## Do mercador
 
-17. **O Mercador de Cartas vende o que vocês caçaram.** A cada Era, ele traz cartas das criaturas mais abatidas na Era anterior, uma de cada, por zeny.
-18. **Quem chegar primeiro, leva.** Não há limite de compras, e a carta vendida não volta naquela Era.
-19. **Cartas de Senhores não estão à venda.** Nem por todo o zeny de Rune-Midgard.
+18. **O Mercador de Cartas vende o que vocês caçaram.** A cada Era, ele traz cartas das criaturas mais abatidas na Era anterior, uma de cada, por zeny.
+19. **Quem chegar primeiro, leva.** Não há limite de compras, e a carta vendida não volta naquela Era.
+20. **Cartas de Senhores não estão à venda.** Nem por todo o zeny de Rune-Midgard.
 
 ## Dos itens divinos
 
-20. **Os quatro Selos Divinos se rompem pelo esforço de muitas Eras.** Cada herói pode romper cada selo uma única vez; os selos lembram de todos os que vieram antes.
-21. **A forja consome os selos.** Quando o anão forja um item divino, os quatro selos se fecham de novo, e o próximo exige um ciclo inteiro.
-22. **Item divino não tem privilégio.** Ele só atravessa a Era se for a relíquia escolhida por seu dono.
-23. **Sem líder, sem forja.** A cada Era, a guilda precisa ser refundada, e só o seu líder é atendido pelo anão.
+21. **Os quatro Selos Divinos se rompem pelo esforço de muitas Eras.** Cada herói pode romper cada selo uma única vez; os selos lembram de todos os que vieram antes.
+22. **A forja consome os selos.** Quando o anão forja um item divino, os quatro selos se fecham de novo, e o próximo exige um ciclo inteiro.
+23. **Item divino não tem privilégio.** Ele só atravessa a Era se for a relíquia escolhida por seu dono.
+24. **Sem líder, sem forja.** A cada Era, a guilda precisa ser refundada, e só o seu líder é atendido pelo anão.
 
 ## Do servidor
 
-24. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
-25. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
+25. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
+26. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
 
 ---
 
