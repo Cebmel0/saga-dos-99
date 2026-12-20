@@ -7,7 +7,7 @@ title: Como funciona
 ## Por que fazer isso
 
 - **Juntar a galera.** O jogo é a desculpa para marcar encontros regulares, presenciais ou a distância.
-- **Jogar com classes que nunca jogamos.** Como nenhuma classe pode se repetir, cada um acaba experimentando o jogo de um jeito novo.
+- **Jogar com classes que nunca jogamos.** Ninguém zera a mesma classe duas vezes, então cada um acaba experimentando o jogo de um jeito novo.
 - **Ter um objetivo que dura anos.** Com mais de 30 classes para zerar, o projeto tem fôlego para muitos encontros.
 
 ## Os encontros
@@ -32,7 +32,7 @@ Cada encontro é uma **run**, e o projeto pega emprestada a estrutura dos jogos 
 | Mapa que vai sendo revelado | Não há teleporte livre: a Kafra só leva a cidades, campos e entradas de masmorra que alguém do grupo já visitou, em qualquer run |
 | Objetivo de longo prazo | As quests dos Selos Divinos somam o progresso de todas as runs; quando os quatro selos caem, o líder da guilda forja um item divino |
 | Loja entre runs | Um mercador vende cartas das espécies mais caçadas na run anterior |
-| Conteúdo que vai sendo desbloqueado | Classes já zeradas saem da lista; as transclasses só liberam depois de zerar as classes básicas |
+| Conteúdo que vai sendo desbloqueado | A classe que você zerou sai da sua lista (os outros ainda podem jogá-la); as transclasses só liberam depois que o grupo zerar todas as classes básicas |
 
 O resultado é um ciclo curto e intenso (uma run por encontro), com uma progressão lenta que acompanha o grupo ao longo dos anos.
 
@@ -53,7 +53,7 @@ Detalhes em [[As Leis do Mundo]]. O retrato atualizado fica em [[O Estado do Mun
 ## Regras resumidas
 
 1. Personagem novo a cada run.
-2. Cada jogador escolhe uma classe que ainda não foi zerada.
+2. Cada jogador escolhe uma classe que ele ainda não zerou. Se o Carlos zerou de Cavaleiro, o Rafa ainda pode ser Cavaleiro numa run seguinte. Na mesma run, cada classe só tem um jogador.
 3. A run termina quando a party chega ao 99 e derrota o boss.
 4. Cada jogador leva um equipamento para a run seguinte, com refino e cartas encaixadas (inclusive de MVP). Consumíveis, materiais e cartas soltas (menos as de MVP) vão para o cofre da guilda.
 5. O servidor roda com rates aceleradas (ponto de partida: 50x de EXP), para que a run caiba em um encontro. O valor será ajustado depois da primeira run.

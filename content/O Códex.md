@@ -15,9 +15,9 @@ title: O Códex
 
 ## Das classes
 
-5. **Nenhuma classe se repete.** Uma classe zerada vira lenda no [[O Panteão|Panteão]] e não pode ser escolhida de novo.
-6. **A escolha é feita por sorteio de ordem.** No início de cada Era, sorteia-se a ordem e cada herói escolhe sua classe entre as que ainda não viraram lenda. A Mestra das Classes, na praça de Prontera, concede a primeira classe no nível de classe 10 e a segunda no nível de classe 40, sem provas, e fecha o caminho das classes que já viraram lenda.
-7. **Os Círculos se abrem em sequência.** As classes transcendentais só são liberadas quando o Primeiro Círculo estiver completo.
+5. **Ninguém zera a mesma classe duas vezes.** A classe que um herói zera vira lenda no [[O Panteão|Panteão]] e fica fechada para o jogador dele nas Eras seguintes. Os outros ainda podem trilhá-la e gravar o próprio nome ao lado do primeiro. Numa mesma Era, cada classe tem um herói só.
+6. **A escolha é feita por sorteio de ordem.** No início de cada Era, sorteia-se a ordem e cada herói escolhe sua classe entre as que o seu jogador ainda não zerou. A Mestra das Classes, na praça de Prontera, concede a primeira classe no nível de classe 10 e a segunda no nível de classe 40, sem provas, e fecha a cada um o caminho das classes que ele já zerou.
+7. **Os Círculos se abrem em sequência.** As classes transcendentais só são liberadas quando todas as classes do Primeiro Círculo tiverem virado lenda, por qualquer herói da guilda.
 8. **As artes das classes foram reforjadas.** Muitas habilidades conjuram mais rápido, duram mais ou golpeiam mais forte do que nos registros antigos de Rune-Midgard. A lista completa fica com o Arauto e cresce entre as Eras.
 
 ## Das relíquias

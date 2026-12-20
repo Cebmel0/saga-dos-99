@@ -18,7 +18,7 @@ Em um servidor que só desperta quando estamos todos juntos, vamos refazer a jor
 
 ## O pacto
 
-A cada Era, o portal se abre. Cinco heróis nascem do zero, cada um numa classe que nunca foi zerada antes. Juntos, sobem do nível 1 ao 99 e enfrentam o boss escolhido para aquela Era.
+A cada Era, o portal se abre. Cinco heróis nascem do zero, cada um numa classe que ainda não zerou. Juntos, sobem do nível 1 ao 99 e enfrentam o boss escolhido para aquela Era.
 
 Quando o boss cai, a Era termina. Cada herói escolhe **uma relíquia**, um único equipamento conquistado na jornada, para entregar ao herói que virá depois dele. O resto do espólio vai para o cofre da guilda.
 
