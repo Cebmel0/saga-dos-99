@@ -27,6 +27,7 @@ E o portal se fecha até a próxima Era.
 ## O que você precisa saber
 
 - [[Como funciona]]: a ideia explicada sem fantasia, em cinco minutos.
+- [[Como entrar no servidor]]: o passo a passo para jogar, direto no navegador.
 - [[O Códex]]: as leis da guilda. Curtas e inegociáveis.
 - [[As Leis do Mundo]]: como Rune-Midgard reage ao que vocês fazem.
 - [[O Estado do Mundo]]: as cicatrizes de cada Era.

@@ -60,7 +60,8 @@ As regras completas, com o tom da campanha, estão em [[O Códex]]. O andamento 
 
 ## O que você precisa para jogar
 
-- Um PC com Windows.
-- A pasta do jogo, que o grupo manda pronta.
-- O Tailscale instalado, para os encontros a distância.
+- Um PC com Chrome ou Edge. O jogo roda no navegador, não precisa baixar nada.
+- O Tailscale instalado e o convite do grupo aceito.
 - Disponibilidade para o dia do encontro.
+
+O passo a passo para entrar está em [[Como entrar no servidor]].
