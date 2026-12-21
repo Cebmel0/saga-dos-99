@@ -49,7 +49,7 @@ O servidor guarda o que acontece em cada run e muda o mundo para a run seguinte:
 - Boss nunca enfrentado fica mais forte a cada run.
 - Cada run sorteia um modificador (mais EXP, mais drop, mais monstros etc.). A primeira run não tem modificador: é o test drive.
 - O teleporte só leva a lugares que o grupo já visitou, e os caminhos abertos valem para as runs seguintes.
-- Mapa conquistado vira território da guilda e pode ganhar um assentamento na entrada. Use `@territorio` no jogo para ver quantos abates faltam no mapa.
+- Mapa conquistado vira território da guilda e pode ganhar um assentamento na entrada. O jogo mostra no chat quantos abates faltam: ao entrar no mapa e a cada 10% da limpeza. Quem mata vê a contagem num balão sobre o personagem a cada abate. Para ver a qualquer momento, use `@territorio`.
 
 Detalhes em [[As Leis do Mundo]]. O retrato atualizado fica em [[O Estado do Mundo]].
 
