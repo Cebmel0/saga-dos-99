@@ -42,7 +42,7 @@ O resultado é um ciclo curto e intenso (uma run por encontro), com uma progress
 
 O servidor guarda o que acontece em cada run e muda o mundo para a run seguinte:
 
-- Mapa muito caçado abre com menos monstros na run seguinte e se recupera aos poucos.
+- Mapa muito caçado abre com menos monstros na run seguinte e se recupera aos poucos. A conta é por espécie: abater numa run 75% do que o mapa abriga dela corta a população pela metade, e a queda máxima é de 80%.
 - Mapa abandonado fica mais cheio e, com o tempo, ganha um mini-boss.
 - O monstro que matar um jogador volta nas runs seguintes como um mini-boss com nome, até alguém derrotá-lo.
 - Cada morte deixa uma lápide no local.
