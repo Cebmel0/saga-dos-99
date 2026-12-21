@@ -8,7 +8,7 @@ title: Era I
 
 - **Data:** a definir
 - **Local:** a definir
-- **Senhor da Era:** a definir (ver [[O Bestiário dos Senhores]])
+- **Senhor da Era:** Eddga, o tigre da floresta de Payon (ver [[O Bestiário dos Senhores]])
 
 ## A party
 
