@@ -51,4 +51,4 @@ Cada selo se rompe quando cinco heróis completam sua prova.
 
 ## Os Senhores
 
-*Todos aguardam.*
+*Todos aguardam. Eddga, Senhor da Era I, é o primeiro a ser desafiado.*

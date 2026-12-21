@@ -49,4 +49,4 @@ Para as Eras finais, ou para os mais corajosos.
 
 | Era | Senhor escolhido | Resultado |
 | --- | --- | --- |
-| [[Era I]] | *a definir* | |
+| [[Era I]] | Eddga | *aguarda* |
