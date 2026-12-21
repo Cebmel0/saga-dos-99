@@ -64,7 +64,7 @@ title: O Códex
 33. **Caminho conquistado não se fecha.** Quando um herói cumpre a prova que abre uma masmorra guardada, como a Mansão de Kiel Hyre, a Torre de Thanatos ou a Abadia Profanada, a entrada fica aberta para toda a guilda, nesta Era e nas seguintes.
 
 34. **As técnicas de platina nascem com o herói.** O que antes exigia uma prova diante da guilda de cada classe, como os Primeiros Socorros, o Avanço Ofensivo ou a Bioética, o herói já sabe ao trilhar o caminho, sem gastar pontos.
-35. **A Kafra atende no coração da praça.** No centro de Prontera, uma Kafra e uma loja de utilidades poupam a caminhada até os cantos da cidade.
+35. **A Kafra atende no coração da praça.** No centro de Prontera, uma Kafra e uma loja de utilidades poupam a caminhada até os cantos da cidade. A fonte ao lado delas está seca. Dizem que a água só volta para quem descer aos esgotos e enfrentar o que brilha no fundo. No dia em que voltar, ela cura quem beber, nesta Era e em todas as seguintes.
 36. **A forja e a botica não erram.** O Ferreiro da Guilda e o Alquimista da Guilda, na praça de Prontera, forjam armas e preparam poções como os mestres do ofício, sem falha. Nada sai pronto do balcão: cobram os mesmos metais, pedras, martelos e ervas que o ofício pede.
 
 ## Do servidor
