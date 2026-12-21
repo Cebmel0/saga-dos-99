@@ -32,6 +32,12 @@ O monstro que derrubar um herói não volta a ser um monstro qualquer. Ele ganha
 
 Onde um herói tombou, ergue-se uma lápide com seu nome, sua classe e a Era de sua queda. Os túmulos se acumulam. Rune-Midgard lembra de cada um.
 
+## A Lei do Sino
+
+No fundo da caverna de Payon há um sino que não deixa os mortos dormirem. Quem chegar até ele decide seu destino em nome de toda a guilda. Quebrado, metade dos mortos-vivos da caverna descansa. Devolvido a quem o tocava, eles se levantam em maior número, e alguns carregam tesouros. A escolha só se cumpre na Era seguinte e dura até que outros heróis desçam e decidam de novo.
+
+*Uma mão toca o sino. Todas ouvem.*
+
 ## A Lei dos Senhores
 
 Os Senhores do [[O Bestiário dos Senhores|Bestiário]] não esperam parados. A cada Era em que ninguém os enfrenta, crescem em poder. Um Senhor derrotado some na Era seguinte, e suas tropas ficam sem comando.
