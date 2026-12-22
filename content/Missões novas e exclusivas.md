@@ -4,7 +4,7 @@ title: Missões novas e exclusivas
 
 > Rune-Midgard guardou histórias que nenhum outro mundo conta.
 
-Estas missões não existem no Ragnarok original: foram escritas para a Saga ou refeitas para ela. Todas podem ser jogadas desde a [[Era I]].
+Estas missões não existem no Ragnarok original: foram escritas para a Saga ou refeitas para ela. Todas podem ser jogadas na [[Era I]].
 
 | Missão | Onde | Nível | Começa com |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@ Estas missões não existem no Ragnarok original: foram escritas para a Saga ou 
 | [[#Quem Fechou a Porta]] | Torre de Geffen | 60 | Osric, no bar de Geffen |
 | [[#Ninguém Avisou Morroc]] | Esfinge | 60 | Yasmin, no acampamento de Morroc |
 | [[#Um Golpe a Menos]] | Ilha da Tartaruga | 70 | Jornadan, no porto de Alberta |
+| [[#Quando os Tigres Fumavam]] | Floresta de Payon | 80 | Capataz Gwangsu, em Payon |
 | [[#Sempre ao Seu Lado]] | Al de Baran | livre | Sylvia, na rua sul de Al de Baran |
 | [[#Portas Abertas]] | Várias cidades | 30 a 65 (sugerido) | Cronista das Guildas, na praça de Prontera |
 
@@ -117,6 +118,19 @@ Embaixo de Byalan qualquer um respira, e ninguém perguntou de quem é o ar. Enq
 
 - **Começa com:** Jacira, perto da marina de Izlude.
 - **Nível:** 50 ou mais.
+
+---
+
+# A missão da Era I
+
+## Quando os Tigres Fumavam
+
+Quatro lenhadores sumiram na floresta de Payon, as árvores deram para andar e a vila já escolheu um culpado. Só uma menina que deixa mel numa pedra discorda.
+
+- **Começa com:** Capataz Gwangsu, no centro de Payon.
+- **Nível:** 80 ou mais, de preferência em party.
+- **Quando:** só na Era em que o Eddga é o Senhor e enquanto ele estiver de pé. Vale começar antes da luta final.
+- **Recompensa:** EXP a cada etapa, 250.000 z, uma Old Purple Box e uma lembrança da história.
 
 ---
 

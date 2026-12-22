@@ -9,6 +9,7 @@ title: Era I
 - **Data:** a definir
 - **Local:** a definir
 - **Senhor da Era:** Eddga, o tigre da floresta de Payon (ver [[O Bestiário dos Senhores]])
+- **Missão da Era:** [[Missões novas e exclusivas#Quando os Tigres Fumavam|Quando os Tigres Fumavam]]
 
 ## A party
 
