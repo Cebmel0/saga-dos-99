@@ -22,7 +22,7 @@ Cada encontro é uma **run**, e o projeto pega emprestada a estrutura dos jogos 
 
 | Ideia roguelike | Como funciona aqui |
 | --- | --- |
-| Cada run começa do zero | Todo mundo cria um personagem novo, que já nasce em Prontera como Aprendiz nível 10/10; a Mestra das Classes, na praça, faz a primeira classe e depois a segunda (nível de classe 40), sem quest |
+| Cada run começa do zero | Todo mundo cria um personagem novo, que já nasce em Prontera como Aprendiz nível 10/10; a Mestra das Classes, na praça, faz a primeira classe e depois a segunda (nível de classe 40), sem quest. As expandidas (Super Aprendiz, Ninja, Justiceiro e Taekwon, com as evoluções Mestre Taekwon e Espiritualista) estão liberadas desde a primeira run |
 | Equipamento inicial | Na loja de armaduras de Prontera, o Intendente da Guilda vende por 1z um kit básico com a arma da sua classe e 500 Poções Vermelhas Compactas; o kit fica preso ao personagem e não pode ser vendido, trocado nem guardado para a próxima run |
 | Slots em equipamentos | Na praça de Prontera, o Ourives da Guilda abre slots em armas e armaduras que têm versão com mais slots, por zeny, com 50% de êxito; se falhar, perde-se só o zeny e a peça fica como estava, com refino e cartas encaixadas |
 | Objetivo claro por run | Chegar ao 99 e derrotar o boss escolhido para aquela run |
@@ -35,7 +35,7 @@ Cada encontro é uma **run**, e o projeto pega emprestada a estrutura dos jogos 
 | Base que vai sendo construída | Campo ou andar de masmorra limpo e com o Chefe do Território derrotado vira território da guilda; na entrada, o grupo paga para montar um assentamento com vendedor de poções, Kafra, curandeiro e vendedor de utilidades, que continua nas runs seguintes |
 | Objetivo de longo prazo | As quests dos Selos Divinos somam o progresso de todas as runs; quando os quatro selos caem, o líder da guilda forja um item divino |
 | Loja entre runs | Um mercador vende cartas das espécies mais caçadas na run anterior |
-| Conteúdo que vai sendo desbloqueado | A classe que você zerou sai da sua lista (os outros ainda podem jogá-la); as transclasses só liberam depois que o grupo zerar todas as classes básicas |
+| Conteúdo que vai sendo desbloqueado | A classe que você zerou sai da sua lista (os outros ainda podem jogá-la); as transclasses só liberam depois que o grupo zerar as 13 classes do Primeiro Círculo (as expandidas não entram nessa conta) |
 
 O resultado é um ciclo curto e intenso (uma run por encontro), com uma progressão lenta que acompanha o grupo ao longo dos anos.
 
