@@ -56,6 +56,18 @@ Alguém avisou que Morroc ia cair. O aviso chegou, foi assinado e sumiu na Esfin
 
 *O silêncio também é uma resposta.*
 
+## A Lei da Chamada
+
+Toda noite, na praia do naufrágio, um contramestre morto chama quarenta e dois nomes. Quarenta e um respondem. Quem descobrir o nome que falta dá a última ordem ao navio, em nome de toda a guilda. Dispensada a tripulação, os mortos desembarcam e metade do navio se esvazia. Dada a ordem de zarpar, todos voltam ao posto, os corredores se enchem e alguns marujos carregam tesouros. A escolha só se cumpre na Era seguinte e dura até que outros heróis toquem o sino e decidam de novo.
+
+*O último a abandonar o navio é quem ainda espera.*
+
+## A Lei da Lasca
+
+Há uma joia que saiu da Ilha da Tartaruga e a ilha sente falta dela. Quem tiver a lasca na mão, diante do espadachim que guarda a ferida, decide em nome de toda a guilda. Devolvida, a ilha dorme e metade de suas criaturas descansa. Levada embora, a ferida continua aberta: as criaturas se multiplicam e algumas carregam tesouros. A escolha só se cumpre na Era seguinte e dura até que outros heróis cheguem à ferida e decidam de novo.
+
+*O maior golpe é o que não foi dado.*
+
 ## A Lei do Fôlego
 
 Embaixo de Byalan qualquer um respira, e ninguém perguntou de quem é o ar. Uma sereia o emprestou a um homem de Izlude, que prometeu voltar na maré seguinte. Quem vencer o rei do mar na praia decide, em nome de toda a guilda, se a promessa se cumpre. Se o homem desce, a canção termina e metade de Byalan descansa. Se volta para casa, o rei não perdoa: as águas se enchem e alguns dos seus carregam tesouros. A escolha só se cumpre na Era seguinte e dura até que outros heróis voltem à praia.
