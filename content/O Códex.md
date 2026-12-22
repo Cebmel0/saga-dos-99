@@ -73,10 +73,14 @@ title: O Códex
 
 39. **Cada Senhor derrotado deixa um troféu.** É um só, da guilda inteira. A Zeladora dos Troféus, na praça de Prontera, guarda todos os que já foram ganhos e os entrega de novo a cada Era, sem ocupar a relíquia de ninguém. No início da Era, a guilda decide quem carrega cada um. A lista está no [[O Relicário|Relicário]].
 
+## Das caixas velhas
+
+40. **Caixa fechada também é moeda.** O Colecionador de Caixas, na praça de Prontera, troca Old Blue Boxes e Old Purple Boxes por equipamentos raros, minérios e frutos de Yggdrasil. Uma roxa vale cinco azuis, venha ela da recompensa de uma quest ou do corpo de um monstro. Abrir a caixa é sorte; entregá-la fechada é escolha.
+
 ## Do servidor
 
-40. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
-41. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
+41. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
+42. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
 
 ---
 
