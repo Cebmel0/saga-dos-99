@@ -64,18 +64,19 @@ title: O Códex
 33. **Caminho conquistado não se fecha.** Quando um herói cumpre a prova que abre uma masmorra guardada, como a Mansão de Kiel Hyre, a Torre de Thanatos ou a Abadia Profanada, a entrada fica aberta para toda a guilda, nesta Era e nas seguintes.
 
 34. **As técnicas de platina nascem com o herói.** O que antes exigia uma prova diante da guilda de cada classe, como os Primeiros Socorros, o Avanço Ofensivo ou a Bioética, o herói já sabe ao trilhar o caminho, sem gastar pontos.
-35. **A Kafra atende no coração da praça.** No centro de Prontera, uma Kafra e uma loja de utilidades poupam a caminhada até os cantos da cidade. A fonte ao lado delas está seca. Dizem que a água só volta para quem descer aos esgotos e enfrentar o que brilha no fundo. No dia em que voltar, ela cura quem beber, nesta Era e em todas as seguintes.
-36. **A forja, a botica e a cozinha não erram.** O Ferreiro da Guilda e o Alquimista da Guilda, na praça de Prontera, forjam armas e preparam poções como os mestres do ofício, sem falha. Nada sai pronto do balcão: cobram os mesmos metais, pedras, martelos e ervas que o ofício pede. Ao lado deles, o Chefe de Cozinha espreme sucos e prepara as comidas que fortalecem o herói, para quem trouxer os ingredientes.
-37. **O homúnculo é fiel desde o primeiro sopro.** A criatura do Alquimista não sente fome nem abandona o dono. Só o sacrifício maior, o S.B.R.44 ou a Explosão Biológica, esgota esse laço, que leva uma hora para se refazer. Contra os Senhores, o S.B.R.44 não responde.
+35. **Os ofícios abriram as portas.** As provas de Alquimistas, Bardos, Arruaceiros, Mercenários, Templários e Sábios agora recebem qualquer herói. A técnica continua com quem é do ofício, mas a história e a recompensa são de quem cumprir a prova, uma vez por Era. Quem fechar as seis, na mesma Era ou em muitas, será para sempre Amigo das Guildas e terá um chapéu à espera com o Cronista das Guildas, na praça de Prontera.
+36. **A Kafra atende no coração da praça.** No centro de Prontera, uma Kafra e uma loja de utilidades poupam a caminhada até os cantos da cidade. A fonte ao lado delas está seca. Dizem que a água só volta para quem descer aos esgotos e enfrentar o que brilha no fundo. No dia em que voltar, ela cura quem beber, nesta Era e em todas as seguintes.
+37. **A forja, a botica e a cozinha não erram.** O Ferreiro da Guilda e o Alquimista da Guilda, na praça de Prontera, forjam armas e preparam poções como os mestres do ofício, sem falha. Nada sai pronto do balcão: cobram os mesmos metais, pedras, martelos e ervas que o ofício pede. Ao lado deles, o Chefe de Cozinha espreme sucos e prepara as comidas que fortalecem o herói, para quem trouxer os ingredientes.
+38. **O homúnculo é fiel desde o primeiro sopro.** A criatura do Alquimista não sente fome nem abandona o dono. Só o sacrifício maior, o S.B.R.44 ou a Explosão Biológica, esgota esse laço, que leva uma hora para se refazer. Contra os Senhores, o S.B.R.44 não responde.
 
 ## Dos troféus
 
-38. **Cada Senhor derrotado deixa um troféu.** É um só, da guilda inteira. A Zeladora dos Troféus, na praça de Prontera, guarda todos os que já foram ganhos e os entrega de novo a cada Era, sem ocupar a relíquia de ninguém. No início da Era, a guilda decide quem carrega cada um. A lista está no [[O Relicário|Relicário]].
+39. **Cada Senhor derrotado deixa um troféu.** É um só, da guilda inteira. A Zeladora dos Troféus, na praça de Prontera, guarda todos os que já foram ganhos e os entrega de novo a cada Era, sem ocupar a relíquia de ninguém. No início da Era, a guilda decide quem carrega cada um. A lista está no [[O Relicário|Relicário]].
 
 ## Do servidor
 
-39. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
-40. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
+40. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
+41. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
 
 ---
 
