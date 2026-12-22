@@ -34,7 +34,7 @@ Onde um herói tombou, ergue-se uma lápide com seu nome, sua classe e a Era de 
 
 ## A Lei das Escolhas
 
-Há lugares em que um herói decide em nome de toda a guilda: um sino, uma porta, um contrato, uma promessa. Conforme a escolha, a masmorra descansa ou se enche, e às vezes de tesouros. A escolha só se cumpre na Era seguinte e dura até que outros heróis voltem e decidam de novo. Onde ficam esses lugares está em [[Missões novas e exclusivas]].
+Há lugares em que um herói decide em nome de toda a guilda. O mundo não avisa o preço de cada resposta. A escolha só se cumpre na Era seguinte e dura até que outros heróis voltem e decidam de novo. Onde ficam esses lugares está em [[Missões novas e exclusivas]].
 
 *Uma mão escolhe. Todas carregam.*
 

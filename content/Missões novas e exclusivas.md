@@ -25,7 +25,7 @@ Estas missões não existem no Ragnarok original: foram escritas para a Saga ou 
 
 - **Em grupo.** Nas missões de combate, o que um membro da party abate conta para todos os que estão no mesmo mapa e na mesma etapa.
 - **Recompensas.** Cada uma sai uma vez por conta em cada Era.
-- **Escolhas da guilda.** Sete missões terminam numa decisão que vale para a guilda inteira. É uma por Era, a do primeiro que decidir. O efeito começa na Era seguinte e dura até outra escolha. Quem chega depois ainda joga a missão e recebe a recompensa.
+- **Escolhas da guilda.** Sete missões terminam numa decisão que vale para a guilda inteira. É uma por Era, a do primeiro que decidir. As consequências aparecem na Era seguinte e duram até outra escolha. Quais são, só quem joga descobre. Quem chega depois ainda joga a missão e recebe a recompensa.
 
 As sete missões com escolha pagam EXP a cada etapa, 250.000 z e uma Old Purple Box no fim, além de uma lembrança da história.
 
@@ -35,7 +35,7 @@ As sete missões com escolha pagam EXP a cada etapa, 250.000 z e uma Old Purple 
 
 ## A Vingança de Anselmo
 
-Tobias procura notícias de um amigo que vivia no campo dos Rockers. O que sobrou da casa de Anselmo explica o silêncio.
+Tobias procura notícias de um amigo que vivia no campo dos Rockers. Faz tempo que ninguém ouve falar de Anselmo.
 
 - **Começa com:** Tobias, na praça de Prontera.
 - **O que ensina:** a caça, o Chefe do Território e o primeiro Acampamento. É a melhor forma de aprender como a guilda conquista um mapa.
@@ -43,12 +43,11 @@ Tobias procura notícias de um amigo que vivia no campo dos Rockers. O que sobro
 
 ## A Sede de Prontera
 
-A fonte da praça secou e a rede de água foi fechada por decreto. Dizem que a água só volta para quem descer aos esgotos e enfrentar o que brilha no fundo.
+A fonte da praça secou e a rede de água foi fechada por decreto. Na fila dos baldes, cada um tem uma explicação diferente.
 
 - **Começa com:** Benta, na fila da fonte da praça de Prontera.
-- **Caminho:** os quatro andares dos esgotos, até o Golden Thief Bug.
-- **Só acontece uma vez.** Quando o Golden Thief Bug cai, com ou sem a missão, a cidade fica curada para sempre. Vale começar antes de alguém derrubar o monstro.
-- **O que muda no mundo:** a fonte passa a recuperar HP e SP de graça, uma vez a cada 5 minutos, nesta Era e em todas as seguintes.
+- **Caminho:** os esgotos de Prontera.
+- **Só acontece uma vez.** Depois que a guilda resolver o problema, ninguém mais pode começar a missão. Vale começar cedo e descer juntos.
 
 ## Não vai na Mel
 
@@ -64,101 +63,60 @@ Há uma florista no sul de Prontera. Há também quem não queira que você comp
 
 ## O Sino dos Sem-Nome
 
-No fundo da caverna de Payon há um sino que não deixa os mortos dormirem. Quem chegar até ele decide seu destino em nome de toda a guilda.
+No fundo da caverna de Payon há um sino que não deixa os mortos dormirem. Alguém voltou a tocá-lo.
 
 *Uma mão toca o sino. Todas ouvem.*
 
 - **Começa com:** Coveiro Dalseok, na entrada da caverna de Payon.
 - **Nível:** 50 ou mais.
 
-| Escolha | Na Era seguinte |
-| --- | --- |
-| Quebrar o sino | Metade dos mortos-vivos da caverna |
-| Devolver o sino a quem o tocava | 50% a mais de mortos-vivos, cada um com 1% de chance extra de soltar uma Old Blue Box |
-
 ## Quem Fechou a Porta
 
-A torre de Geffen é uma tampa, e há quem bata do lado de baixo. Fechada a porta, os nomes dos presos ficam gravados na pedra. Aberta, os presos saem, e com eles tudo o que os antigos magos temiam.
+A torre de Geffen é uma tampa, e há quem bata do lado de baixo. Um homem no bar da cidade sabe quem trancou a porta e não dorme desde então.
 
 *Quem tranca uma porta escolhe de que lado fica.*
 
 - **Começa com:** Osric, no bar de Geffen.
 - **Nível:** 60 ou mais.
 
-| Escolha | Na Era seguinte |
-| --- | --- |
-| Fechar a porta | Metade dos monstros comuns da masmorra de Geffen |
-| Abrir a porta | 50% a mais de monstros comuns |
-
 ## O Aluguel do Rei
 
-Os gatunos de Morroc moram na tumba de um rei e pagam por isso. Quando o ouro foi falso, o rei passou a cobrar em gente. Quem vencer o Contador diante da balança decide o contrato.
+Os gatunos de Morroc moram na tumba de um rei e pagam por isso. Ultimamente, alguns deles entram na Pirâmide e não saem.
 
 *Os mortos também conferem o troco.*
 
 - **Começa com:** Dalila, no acampamento de Morroc.
 - **Nível:** 50 ou mais.
 
-| Escolha | Na Era seguinte |
-| --- | --- |
-| Pagar o aluguel | Metade dos monstros comuns da Pirâmide |
-| Rasgar o contrato | 50% a mais de monstros comuns, cada um com 1% de chance extra de soltar uma Old Blue Box |
-
 ## Ninguém Avisou Morroc
 
-Alguém avisou que Morroc ia cair. O aviso chegou, foi assinado e sumiu na Esfinge com seis mercenários. Quem encontrar os seis decide o que a cidade vai saber.
-
-*O silêncio também é uma resposta.*
+Na noite em que Morroc caiu, onde estavam os mercenários? Yasmin ainda procura um parceiro que não voltou.
 
 - **Começa com:** Yasmin, no acampamento de Morroc.
 - **Nível:** 60 ou mais.
 
-| Escolha | Na Era seguinte |
-| --- | --- |
-| Contar a verdade | Metade dos monstros comuns da Esfinge |
-| Guardar o silêncio | 50% a mais de monstros comuns, cada um com 1% de chance extra de soltar uma Old Blue Box |
-
 ## O Último a Abandonar o Navio
 
-Toda noite, na praia do naufrágio, um contramestre morto chama quarenta e dois nomes. Quarenta e um respondem. Quem descobrir o nome que falta dá a última ordem ao navio.
+Toda noite, na praia do naufrágio, um contramestre morto chama quarenta e dois nomes. Quarenta e um respondem. Falta descobrir de quem é o último.
 
 *O último a abandonar o navio é quem ainda espera.*
 
 - **Começa com:** Martim, no porto de Alberta.
 - **Nível:** 45 ou mais.
 
-| Escolha | Na Era seguinte |
-| --- | --- |
-| Dispensar a tripulação | Metade dos monstros comuns do Navio Naufragado |
-| Dar ordem de zarpar | 50% a mais de monstros comuns, cada um com 1% de chance extra de soltar uma Old Blue Box |
-
 ## Um Golpe a Menos
 
-Há uma joia que saiu da Ilha da Tartaruga e a ilha sente falta dela. Quem tiver a lasca na mão, diante do espadachim que guarda a ferida, decide se ela volta.
-
-*O maior golpe é o que não foi dado.*
+Uma neblina estranha chegou ao porto de Alberta. Jornadan já a viu antes, na Ilha da Tartaruga.
 
 - **Começa com:** Jornadan, no porto de Alberta, que paga a primeira viagem.
 - **Nível:** 70 ou mais.
 
-| Escolha | Na Era seguinte |
-| --- | --- |
-| Devolver a lasca | Metade dos monstros comuns da Ilha da Tartaruga |
-| Levar a lasca | 50% a mais de monstros comuns, cada um com 1% de chance extra de soltar uma Old Blue Box |
-
 ## O Homem da Luneta
 
-Embaixo de Byalan qualquer um respira, e ninguém perguntou de quem é o ar. Uma sereia o emprestou a um homem de Izlude, que prometeu voltar na maré seguinte. Quem vencer o rei do mar na praia decide se a promessa se cumpre.
-
-*Promessa feita ao mar não prescreve.*
+Embaixo de Byalan qualquer um respira, e ninguém perguntou de quem é o ar. Enquanto isso, em Izlude, há quem se levante dormindo e ande para o mar.
 
 - **Começa com:** Jacira, perto da marina de Izlude.
 - **Nível:** 50 ou mais.
-
-| Escolha | Na Era seguinte |
-| --- | --- |
-| Deixar Baltasar descer ao mar | Metade dos monstros comuns de Byalan |
-| Mandar Baltasar para casa | 50% a mais de monstros comuns, cada um com 1% de chance extra de soltar uma Old Blue Box |
 
 ---
 
@@ -166,12 +124,11 @@ Embaixo de Byalan qualquer um respira, e ninguém perguntou de quem é o ar. Uma
 
 ## Sempre ao Seu Lado
 
-A senha número 1 do armazém da Kafra nunca foi resgatada. A caminhada por Al de Baran conta a história da Corporação Kafra e termina dentro da sede.
+A senha número 1 do armazém da Kafra nunca foi resgatada. A caminhada por Al de Baran conta a história da Corporação Kafra.
 
 - **Começa com:** Sylvia, na rua sul de Al de Baran.
 - **Nível:** livre, sem combate. Cada jogador faz a sua, mesmo em party.
 - **Recompensa:** 25% e depois 50% da EXP do nível, mais uma Kafra Band.
-- **O que muda no mundo:** nada. É só pela história.
 
 ## Portas Abertas
 
