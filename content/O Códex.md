@@ -16,8 +16,8 @@ title: O Códex
 ## Das classes
 
 5. **Ninguém zera a mesma classe duas vezes.** A classe que um herói zera vira lenda no [[O Panteão|Panteão]] e fica fechada para o jogador dele nas Eras seguintes. Os outros ainda podem trilhá-la e gravar o próprio nome ao lado do primeiro. Numa mesma Era, cada classe tem um herói só.
-6. **A escolha é feita por sorteio de ordem.** No início de cada Era, sorteia-se a ordem e cada herói escolhe sua classe entre as que o seu jogador ainda não zerou. A Mestra das Classes, na praça de Prontera, concede a primeira classe no nível de classe 10 e a segunda no nível de classe 40, sem provas, e fecha a cada um o caminho das classes que ele já zerou.
-7. **Os Círculos se abrem em sequência.** As classes transcendentais só são liberadas quando todas as classes do Primeiro Círculo tiverem virado lenda, por qualquer herói da guilda.
+6. **A escolha é feita por sorteio de ordem.** No início de cada Era, sorteia-se a ordem e cada herói escolhe sua classe entre as que o seu jogador ainda não zerou. A Mestra das Classes, na praça de Prontera, concede a primeira classe no nível de classe 10 e a segunda no nível de classe 40, sem provas. As classes expandidas (Super Aprendiz, Ninja, Justiceiro e Taekwon, que depois vira Mestre Taekwon ou Espiritualista) estão abertas desde a Era I. A Mestra também fecha a cada um o caminho das classes que ele já zerou.
+7. **O Terceiro Círculo está selado.** O Primeiro e o Segundo estão abertos desde a Era I. As classes transcendentais só são liberadas quando todas as classes do Primeiro Círculo tiverem virado lenda, por qualquer herói da guilda. As lendas do Segundo Círculo, o das expandidas, enchem o Panteão, mas não contam para romper esse selo.
 8. **As artes das classes foram reforjadas.** Muitas habilidades conjuram mais rápido, duram mais ou golpeiam mais forte do que nos registros antigos de Rune-Midgard. A lista completa fica com o Arauto e cresce entre as Eras.
 
 ## Das relíquias
@@ -58,7 +58,7 @@ title: O Códex
 27. **Quem errou o caminho pode refazê-lo.** Até o nível 40, a Preceptora das Classes, na praça de Prontera, refaz atributos e habilidades sem cobrar nada. Depois disso, o caminho está traçado.
 28. **Carta nenhuma se perde no desencaixe.** O Artífice das Cartas tira as cartas de um equipamento por zeny, sem falha. O equipamento e as cartas saem inteiros.
 29. **A guilda tem arcas para a Era.** As Arcas da Guilda guardam o que for de todos durante a Era, para dividir o saque sem trocas ao vivo. Na travessia, ficam vazias.
-30. **O Provedor da Guilda não depende da sorte.** Gemas, flechas, água benta e frascos estão à venda ao lado da Mestra das Classes, pelo preço de sempre. Nenhuma habilidade consome gemas, mas o Alquimista da Guilda ainda as pede em algumas poções.
+30. **O Provedor da Guilda não depende da sorte.** Gemas, flechas, balas, shurikens, kunais, água benta e frascos estão à venda ao lado da Mestra das Classes, pelo preço de sempre. Nenhuma habilidade consome gemas, mas o Alquimista da Guilda ainda as pede em algumas poções.
 31. **O herói carrega mais.** Em Rune-Midgard, cada herói aguenta o dobro do peso dos registros antigos.
 32. **A morte cobra menos experiência.** Quem tomba perde metade da experiência dos registros antigos. O nêmesis e o túmulo já guardam a lembrança da queda.
 33. **Caminho conquistado não se fecha.** Quando um herói cumpre a prova que abre uma masmorra guardada, como a Mansão de Kiel Hyre, a Torre de Thanatos ou a Abadia Profanada, a entrada fica aberta para toda a guilda, nesta Era e nas seguintes.
