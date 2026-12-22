@@ -38,6 +38,12 @@ No fundo da caverna de Payon há um sino que não deixa os mortos dormirem. Quem
 
 *Uma mão toca o sino. Todas ouvem.*
 
+## A Lei da Porta
+
+A torre de Geffen é uma tampa, e há quem bata do lado de baixo. Quem chegar ao selo decide seu destino em nome de toda a guilda. Fechada a porta, os nomes dos presos ficam gravados na pedra e metade dos monstros sob a torre descansa. Aberta, os presos saem, e com eles tudo o que os antigos magos temiam. A escolha só se cumpre na Era seguinte e dura até que outros heróis desçam e decidam de novo.
+
+*Quem tranca uma porta escolhe de que lado fica.*
+
 ## A Lei dos Senhores
 
 Os Senhores do [[O Bestiário dos Senhores|Bestiário]] não esperam parados. A cada Era em que ninguém os enfrenta, crescem em poder. Um Senhor derrotado some na Era seguinte, e suas tropas ficam sem comando.
