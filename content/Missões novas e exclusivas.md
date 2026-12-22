@@ -9,6 +9,7 @@ Estas missões não existem no Ragnarok original: foram escritas para a Saga ou 
 | Missão | Onde | Nível | Começa com |
 | --- | --- | --- | --- |
 | [[#A Vingança de Anselmo]] | Prontera e campo dos Rockers | livre | Tobias, na praça de Prontera |
+| [[#Não vai na Mel]] | Sul de Prontera | livre | Mercadora ao lado da florista |
 | [[#A Sede de Prontera]] | Esgotos de Prontera | livre | Benta, na fila da fonte da praça |
 | [[#O Último a Abandonar o Navio]] | Navio Naufragado | 45 | Martim, no porto de Alberta |
 | [[#O Sino dos Sem-Nome]] | Caverna de Payon | 50 | Coveiro Dalseok, na entrada da caverna |
@@ -48,6 +49,14 @@ A fonte da praça secou e a rede de água foi fechada por decreto. Dizem que a �
 - **Caminho:** os quatro andares dos esgotos, até o Golden Thief Bug.
 - **Só acontece uma vez.** Quando o Golden Thief Bug cai, com ou sem a missão, a cidade fica curada para sempre. Vale começar antes de alguém derrubar o monstro.
 - **O que muda no mundo:** a fonte passa a recuperar HP e SP de graça, uma vez a cada 5 minutos, nesta Era e em todas as seguintes.
+
+## Não vai na Mel
+
+Há uma florista no sul de Prontera. Há também quem não queira que você compre com ela.
+
+- **Começa com:** a mercadora ao lado da florista, no sul de Prontera.
+- **Nível:** livre, sem combate. São três perguntas, e errar uma volta para a primeira.
+- **Recompensa:** uma Old Blue Box e um conselho.
 
 ---
 
