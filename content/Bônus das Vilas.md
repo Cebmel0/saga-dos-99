@@ -6,7 +6,7 @@ Quando um assentamento chega ao último estágio, a Vila, o mapa dá um bônus p
 
 O Marco do Assentamento mostra o bônus do mapa antes do pagamento. No jogo, `@bonus` lista o que já vale.
 
-Bônus de habilidade só serve a quem tem a habilidade.
+Bônus de habilidade só serve a quem tem a habilidade. Os de transclasse e das classes expandidas passam a valer quando alguém jogar com elas.
 
 ## Campos
 
@@ -74,10 +74,10 @@ Bônus de habilidade só serve a quem tem a habilidade.
 | `prt_fild10` | Arredores de Prontera (10) | SP máximo +5 |
 | `prt_fild11` | Arredores de Prontera (11) | Ataque +5 |
 | `xmas_fild01` | Arredores de Lutie | INT +1 |
-| `cmd_fild01` | Floresta Papuchica | Dano de Escudo Bumerangue +2% |
-| `cmd_fild02` | Praia Kokomo | Dano de Escudo Bumerangue +3% |
-| `cmd_fild03` | Mangue Zenhai | Dano de Golpe de Escudo (Smite) +5% |
-| `cmd_fild04` | Praia Kokomo | Dano de Espíritos Anciões +5% |
+| `cmd_fild01` | Floresta Papuchica | Dano de Sacrifício do Mártir +2% |
+| `cmd_fild02` | Praia Kokomo | Dano de Sacrifício do Mártir +3% |
+| `cmd_fild03` | Mangue Zenhai | Dano de Choque Rápido +5% |
+| `cmd_fild04` | Praia Kokomo | Dano de Esma +5% |
 | `cmd_fild05` | Campos de Comodo (5) | Ataque +2 |
 | `cmd_fild06` | Fortaleza Oeste de Sanderman | Ataque mágico +2 |
 | `cmd_fild07` | Ilha do Farol de Pharos | HP máximo +50 |
@@ -86,22 +86,22 @@ Bônus de habilidade só serve a quem tem a habilidade.
 | `yuno_fild01` | Fronteira de Al De Baran | Dano de Armadilha Congelante +10% |
 | `yuno_fild02` | Arredores de Juno (2) | Dano de Armadilha Explosiva +10% |
 | `yuno_fild03` | Planalto de Elmes | Dano de Armadilha Atordoante +10% |
-| `yuno_fild04` | Planalto de Elmes | Dano de Ataque Aéreo +5% |
+| `yuno_fild04` | Planalto de Elmes | Dano de Assalto do Falcão +5% |
 | `ama_fild01` | Arredores de Amatsu | Tempo de conjuração -10% |
 | `gon_fild01` | Arredores de Kunlun | HP recuperado por consumíveis +2%, SP recuperado por consumíveis +2% |
 | `um_fild01` | Floresta de Luluka | Dano de Fúria da Terra +10% |
 | `um_fild02` | Floresta de Hoomga | Dano de Perfurar +3% |
 | `um_fild03` | Pantano de Kalala | Dano de Brandir Lança +3% |
-| `um_fild04` | Selva de Hoomga | Dano de Crux Magnum +5% |
+| `um_fild04` | Selva de Hoomga | Dano de Gloria Domini +50% (+1000 no nível 5) |
 | `nif_fild01` | Skellington | Dano crítico +2% |
 | `nif_fild02` | Vale de Gyoll | Dano crítico +3% |
 | `lou_fild01` | Arredores de Louyang | DEF de equipamento +2 |
 | `ayo_fild01` | Arredores de Ayothaya (1) | HP recuperado por consumíveis +2%, SP recuperado por consumíveis +2% |
 | `ayo_fild02` | Arredores de Ayothaya (2) | HP recuperado por consumíveis +2%, SP recuperado por consumíveis +2% |
-| `yuno_fild05` | Campos de Yuno (5) | Dano de Chuva de Flechas +10% |
+| `yuno_fild05` | Campos de Yuno (5) | Dano de Tiro Preciso +10% |
 | `yuno_fild07` | Desfiladeiro Elmes | Dano de Flecha Melódica +5% |
-| `yuno_fild08` | Academia Kiel Hyre | Dano de Flecha Melódica +5% |
-| `yuno_fild09` | Acampamento dos Guardas de Schwaltzwald | Dano de Estilingue +5% |
+| `yuno_fild08` | Academia Kiel Hyre | Dano de Vulcão de Flechas +5% |
+| `yuno_fild09` | Acampamento dos Guardas de Schwaltzwald | Dano de Vulcão de Flechas +5% |
 | `yuno_fild11` | Arredores de Juno (11) | Dano de Ataque Surpresa +5% |
 | `yuno_fild12` | Controle da Fronteira | Dano de Lâminas Destruidoras +5% |
 | `ein_fild06` | Arredores de Einbroch (6) | Ataque +5 |
@@ -163,11 +163,11 @@ Bônus de habilidade só serve a quem tem a habilidade.
 | `in_sphinx1` | Esfinge (1) | DES +1 |
 | `gef_dun00` | Calabouco de Geffen (0) | DEFM do inimigo ignorada +1% |
 | `pay_dun00` | Caverna de Payon (0) | Defesa contra a raça Morto-Vivo +1% |
-| `iz_dun00` | Tunel Submarino (0) | Dano de Rajada Congelante +5% |
+| `iz_dun00` | Tunel Submarino (0) | Dano de Lança Congelante +5% |
 | `orcsdun01` | Caverna dos Orcs (1) | Dano de Crux Divinum +5% |
 | `glast_01` | Glast Heim | Velocidade de movimento +1% |
 | `c_tower1` | Torre do Relogio (1) | Dano de Terror Ácido +5% |
-| `alde_dun01` | Subsolo da Torre do Relogio (1) | Dano de Terror Ácido +5% |
+| `alde_dun01` | Subsolo da Torre do Relogio (1) | Dano de Bomba Ácida +5% |
 | `mjo_dun01` | Mina Abandonada (1) | Dano físico em monstros de propriedade Veneno +1%, Dano mágico em monstros de propriedade Veneno +1% |
 | `treasure01` | Navio Fantasma | SOR +1 |
 | `anthell01` | Formigueiro Infernal (1) | Defesa contra tamanho Pequeno +1% |
@@ -186,7 +186,7 @@ Bônus de habilidade só serve a quem tem a habilidade.
 | `abbey01` | Monasterio (1) | Dano mágico de propriedade Fantasma +4% |
 | `juperos_01` | Ruinas de Juperos (1) | Dano de Tocaia +5% |
 | `kh_dun01` | Fabrica de Robos (1) | Dano de Trovão de Júpiter +5% |
-| `mag_dun01` | Caverna de Magma (1) | Dano de Tocaia +5% |
+| `mag_dun01` | Caverna de Magma (1) | Dano de Impacto Meteoro +5% |
 | `odin_tem01` | Templo de Odin (1) | Velocidade de ataque +1% |
 | `xmas_dun01` | Fabrica de Brinquedos (1) | AGI +1 |
 | `tha_t01` | Torre de Thanatos (1) | Defesa física contra o Thanatos +1%, Defesa mágica contra o Thanatos +1% |
@@ -197,7 +197,7 @@ Bônus de habilidade só serve a quem tem a habilidade.
 | `abyss_01` | Caverna Subterranea do Lago do Abismo (1) | Defesa contra a raça Dragão +2% |
 | `abyss_02` | Caverna Subterranea do Lago do Abismo (2) | Defesa contra a raça Dragão +3% |
 | `abyss_03` | Caverna Subterranea do Lago do Abismo (3) | EXP +5% |
-| `alde_dun02` | Subsolo da Torre do Relogio (2) | Dano de Cavalo de Pau +5% |
+| `alde_dun02` | Subsolo da Torre do Relogio (2) | Dano de Choque de Carrinho +5% |
 | `alde_dun03` | Subsolo da Torre do Relogio (3) | Dano de Cavalo de Pau +7% |
 | `alde_dun04` | Subsolo da Torre do Relogio (4) | Dano de Cavalo de Pau +7% |
 | `ama_dun02` | Floresta Subterranea | Pós-conjuração -5% |
@@ -219,18 +219,18 @@ Bônus de habilidade só serve a quem tem a habilidade.
 | `gl_cas02` | Castelo de Glast Heim (2) | Dano de Combo Quádruplo +5% |
 | `gl_church` | Abadia de Glast Heim | Conjuração do Disparo de Esferas -500 ms |
 | `gl_chyard` | Cemiterio de Glast Heim | Conjuração do Disparo de Esferas -500 ms |
-| `gl_dun01` | Caverna Profunda de Glast Heim (1) | Dano de Relâmpago +5% |
-| `gl_dun02` | Caverna Profunda de Glast Heim (2) | Dano de Tempestade de Raios +10% |
-| `gl_in01` | Biblioteca de Glast Heim | Dano de Impacto Psíquico +5% |
-| `gl_knt01` | Cavalaria de Glast Heim (1) | Dano de Rajada de Flechas +5% |
-| `gl_knt02` | Cavalaria de Glast Heim (2) | Dano de Chuva de Flechas +10% |
+| `gl_dun01` | Caverna Profunda de Glast Heim (1) | Dano de Brisa Cortante +5% |
+| `gl_dun02` | Caverna Profunda de Glast Heim (2) | Dano de Descarga Elétrica +10% |
+| `gl_in01` | Biblioteca de Glast Heim | Dano de Ataque Total +5% |
+| `gl_knt01` | Cavalaria de Glast Heim (1) | Dano de Rastrear o Alvo +5% |
+| `gl_knt02` | Cavalaria de Glast Heim (2) | Dano de Desperado +10% |
 | `gl_prison` | Prisao de Glast Heim (1) | Dano de Combo Quádruplo +5% |
-| `gl_prison1` | Prisao de Glast Heim (2) | Dano de O Último Dragão +5% |
-| `gl_sew01` | Esgotos de Glast Heim (1) | Dano de Faca Envenenada +5% |
-| `gl_sew02` | Esgotos de Glast Heim (2) | Dano de Envenenar +10% |
-| `gl_sew03` | Esgotos de Glast Heim (3) | Dano de Lanças de Fogo +5% |
-| `gl_sew04` | Esgotos de Glast Heim (4) | Dano de Barreira de Fogo +10% |
-| `gl_step` | Escadarias de Glast Heim | Dano de Combo Triplo +10% |
+| `gl_prison1` | Prisao de Glast Heim (2) | Dano de Combo Esmagador +5% |
+| `gl_sew01` | Esgotos de Glast Heim (1) | Dano de Arremessar Kunai +5% |
+| `gl_sew02` | Esgotos de Glast Heim (2) | Dano de Shuriken Huuma +10% |
+| `gl_sew03` | Esgotos de Glast Heim (3) | Dano de Pétalas Flamejantes +5% |
+| `gl_sew04` | Esgotos de Glast Heim (4) | Dano de Escudo de Chamas +10% |
+| `gl_step` | Escadarias de Glast Heim | Dano dos chutes do Taekwon +10% |
 | `gon_dun02` | Tabuleiro de Go | Tempo de conjuração -2% |
 | `gon_dun03` | Terra das Fadas | Pós-conjuração -5% |
 | `ice_dun02` | Caverna de Gelo (2) | VIT +1 |
@@ -239,11 +239,11 @@ Bônus de habilidade só serve a quem tem a habilidade.
 | `in_sphinx3` | Esfinge (3) | Pós-conjuração -3% |
 | `in_sphinx4` | Esfinge (4) | Tempo de conjuração -3% |
 | `in_sphinx5` | Esfinge (5) | Tempo de conjuração -2% |
-| `iz_dun01` | Tunel Submarino (1) | Dano de Congelar +5% |
+| `iz_dun01` | Tunel Submarino (1) | Dano de Grande Floco de Neve +5% |
 | `iz_dun02` | Tunel Submarino (2) | Dano de Lanças de Gelo +5% |
 | `iz_dun03` | Tunel Submarino (3) | Dano de Nevasca +10% |
 | `iz_dun04` | Tunel Submarino (4) | Dano de Esfera d'Água +5% |
-| `jupe_core` | Centro de Juperos | Dano de Lâminas Destruidoras +2% |
+| `jupe_core` | Centro de Juperos | Dano de Destruidor de Almas +2% |
 | `juperos_02` | Ruinas de Juperos (2) | Dano de Explosão Tóxica +5% |
 | `kh_dun02` | Fabrica de Robos (2) | Dano de Ira de Thor +2% |
 | `lhz_dun02` | Biolaboratorio (2) | Defesa contra a raça Humanoide +1% |
