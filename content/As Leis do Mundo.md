@@ -32,47 +32,11 @@ O monstro que derrubar um herói não volta a ser um monstro qualquer. Ele ganha
 
 Onde um herói tombou, ergue-se uma lápide com seu nome, sua classe e a Era de sua queda. Os túmulos se acumulam. Rune-Midgard lembra de cada um.
 
-## A Lei do Sino
+## A Lei das Escolhas
 
-No fundo da caverna de Payon há um sino que não deixa os mortos dormirem. Quem chegar até ele decide seu destino em nome de toda a guilda. Quebrado, metade dos mortos-vivos da caverna descansa. Devolvido a quem o tocava, eles se levantam em maior número, e alguns carregam tesouros. A escolha só se cumpre na Era seguinte e dura até que outros heróis desçam e decidam de novo.
+Há lugares em que um herói decide em nome de toda a guilda: um sino, uma porta, um contrato, uma promessa. Conforme a escolha, a masmorra descansa ou se enche, e às vezes de tesouros. A escolha só se cumpre na Era seguinte e dura até que outros heróis voltem e decidam de novo. Onde ficam esses lugares está em [[Missões novas e exclusivas]].
 
-*Uma mão toca o sino. Todas ouvem.*
-
-## A Lei da Porta
-
-A torre de Geffen é uma tampa, e há quem bata do lado de baixo. Quem chegar ao selo decide seu destino em nome de toda a guilda. Fechada a porta, os nomes dos presos ficam gravados na pedra e metade dos monstros sob a torre descansa. Aberta, os presos saem, e com eles tudo o que os antigos magos temiam. A escolha só se cumpre na Era seguinte e dura até que outros heróis desçam e decidam de novo.
-
-*Quem tranca uma porta escolhe de que lado fica.*
-
-## A Lei do Aluguel
-
-Os gatunos de Morroc moram na tumba de um rei e pagam por isso. Quando o ouro foi falso, o rei passou a cobrar em gente. Quem vencer o Contador diante da balança decide o contrato em nome de toda a guilda. Pago, o rei dorme e a Pirâmide se esvazia pela metade. Rasgado, ele manda cobrar: os corredores se enchem e alguns cobradores carregam tesouros. A escolha só se cumpre na Era seguinte e dura até que outros heróis voltem à balança.
-
-*Os mortos também conferem o troco.*
-
-## A Lei do Aviso
-
-Alguém avisou que Morroc ia cair. O aviso chegou, foi assinado e sumiu na Esfinge com seis mercenários. Quem encontrar os seis decide, em nome de toda a guilda, o que a cidade vai saber. Contada a verdade, eles voltam para casa e metade da Esfinge descansa. Guardado o silêncio, os mortos se levantam em maior número e alguns carregam tesouros. A escolha só se cumpre na Era seguinte e dura até que outros heróis desçam e decidam de novo.
-
-*O silêncio também é uma resposta.*
-
-## A Lei da Chamada
-
-Toda noite, na praia do naufrágio, um contramestre morto chama quarenta e dois nomes. Quarenta e um respondem. Quem descobrir o nome que falta dá a última ordem ao navio, em nome de toda a guilda. Dispensada a tripulação, os mortos desembarcam e metade do navio se esvazia. Dada a ordem de zarpar, todos voltam ao posto, os corredores se enchem e alguns marujos carregam tesouros. A escolha só se cumpre na Era seguinte e dura até que outros heróis toquem o sino e decidam de novo.
-
-*O último a abandonar o navio é quem ainda espera.*
-
-## A Lei da Lasca
-
-Há uma joia que saiu da Ilha da Tartaruga e a ilha sente falta dela. Quem tiver a lasca na mão, diante do espadachim que guarda a ferida, decide em nome de toda a guilda. Devolvida, a ilha dorme e metade de suas criaturas descansa. Levada embora, a ferida continua aberta: as criaturas se multiplicam e algumas carregam tesouros. A escolha só se cumpre na Era seguinte e dura até que outros heróis cheguem à ferida e decidam de novo.
-
-*O maior golpe é o que não foi dado.*
-
-## A Lei do Fôlego
-
-Embaixo de Byalan qualquer um respira, e ninguém perguntou de quem é o ar. Uma sereia o emprestou a um homem de Izlude, que prometeu voltar na maré seguinte. Quem vencer o rei do mar na praia decide, em nome de toda a guilda, se a promessa se cumpre. Se o homem desce, a canção termina e metade de Byalan descansa. Se volta para casa, o rei não perdoa: as águas se enchem e alguns dos seus carregam tesouros. A escolha só se cumpre na Era seguinte e dura até que outros heróis voltem à praia.
-
-*Promessa feita ao mar não prescreve.*
+*Uma mão escolhe. Todas carregam.*
 
 ## A Lei dos Senhores
 
