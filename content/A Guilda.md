@@ -4,17 +4,15 @@ title: A Guilda
 
 ![[emblema.svg|300]]
 
-> Cinco nomes. Uma promessa.
+> Muitos nomes. Uma promessa.
 
-Estes são os aventureiros que responderam à [[index|Convocação]].
+A guilda é de quem responde à [[index|Convocação]]. Não há número certo de heróis: a cada Era, joga quem estiver lá quando o portal abrir.
 
-| Herói | Função na guilda | Lendas conquistadas |
-| --- | --- | --- |
-| Carlos | Arauto (organiza as Eras e guarda as Crônicas) | 0 |
-| Caique | Mestre do Portal (mantém o servidor) | 0 |
-| Vitor | | 0 |
-| Rafa | | 0 |
-| Lucas | | 0 |
+| Função | O que faz |
+| --- | --- |
+| Arauto | Organiza as Eras e guarda as Crônicas |
+| Mestre do Portal | Mantém o servidor |
+| Heróis | Sobem ao 99, enfrentam os Senhores e escrevem o próprio nome no [[O Panteão|Panteão]] |
 
 ## Emblema e lema
 

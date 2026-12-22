@@ -12,9 +12,9 @@ Baixe e instale pelo site oficial: https://tailscale.com/download
 
 Abra o Tailscale e crie uma conta. Pode entrar com a conta do Google.
 
-## 3. Aceitar o convite do Carlos
+## 3. Aceitar o convite
 
-Peça o convite ao Carlos (ele manda por mensagem, não fica publicado aqui) e aceite. Depois disso, o PC do Carlos aparece na lista de dispositivos do seu Tailscale.
+Peça o convite a quem organiza a campanha (ele chega por mensagem, não fica publicado aqui) e aceite. Depois disso, o PC do servidor aparece na lista de dispositivos do seu Tailscale.
 
 ## 4. Abrir o jogo
 
@@ -39,6 +39,6 @@ Nas próximas vezes, entre só com o usuário, sem o final: `fulano`.
 
 ## Quando o servidor está no ar
 
-O servidor roda no PC do Carlos e só fica no ar quando ele liga, normalmente nos dias de encontro. Se a página não abrir, confira se o Tailscale está conectado e pergunte ao Carlos se o servidor está ligado.
+O servidor roda no PC de quem organiza a campanha e só fica no ar quando é ligado, normalmente nos dias de encontro. Se a página não abrir, confira se o Tailscale está conectado e pergunte no grupo se o servidor está ligado.
 
 Voltar para [[Como funciona]].

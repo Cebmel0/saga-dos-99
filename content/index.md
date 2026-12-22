@@ -4,7 +4,7 @@ title: A Convocação
 
 ![[banner.svg]]
 
-> Cinco aventureiros. Um mundo que só abre suas portas uma vez a cada Era. Uma jornada que não termina enquanto houver uma classe sem lenda.
+> Uma guilda. Um mundo que só abre suas portas uma vez a cada Era. Uma jornada que não termina enquanto houver uma classe sem lenda.
 
 Aventureiro,
 
@@ -18,7 +18,7 @@ Em um servidor que só desperta quando estamos todos juntos, vamos refazer a jor
 
 ## O pacto
 
-A cada Era, o portal se abre. Cinco heróis nascem do zero, cada um numa classe que ainda não zerou. Juntos, sobem do nível 1 ao 99 e enfrentam o boss escolhido para aquela Era.
+A cada Era, o portal se abre. Os heróis nascem do zero, cada um numa classe que ainda não zerou. Juntos, sobem do nível 1 ao 99 e enfrentam o boss escolhido para aquela Era.
 
 Quando o boss cai, a Era termina. Cada herói escolhe **uma relíquia**, um único equipamento conquistado na jornada, para entregar ao herói que virá depois dele. O resto do espólio vai para o cofre da guilda.
 
@@ -30,11 +30,12 @@ E o portal se fecha até a próxima Era.
 - [[Como entrar no servidor]]: o passo a passo para jogar, direto no navegador.
 - [[O Códex]]: as leis da guilda. Curtas e inegociáveis.
 - [[As Leis do Mundo]]: como Rune-Midgard reage ao que vocês fazem.
+- [[Missões novas e exclusivas]]: as histórias que só existem aqui.
 - [[O Estado do Mundo]]: as cicatrizes de cada Era.
 - [[O Panteão]]: todas as classes de Rune-Midgard e quais já viraram lenda.
 - [[O Relicário]]: os itens que atravessaram as Eras.
 - [[O Bestiário dos Senhores]]: os bosses que aguardam por nós.
-- [[A Guilda]]: os cinco que responderam ao chamado.
+- [[A Guilda]]: os que respondem ao chamado.
 - [[Era I]]: a primeira de muitas.
 
 ---

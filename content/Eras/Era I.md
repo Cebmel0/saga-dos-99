@@ -15,10 +15,6 @@ title: Era I
 | Herói | Classe | Nível final | Relíquia escolhida |
 | --- | --- | --- | --- |
 | | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
 
 ## Crônica
 
