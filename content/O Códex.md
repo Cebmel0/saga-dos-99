@@ -77,14 +77,18 @@ title: O Códex
 
 40. **Caixa fechada também é moeda.** O Colecionador de Caixas, na praça de Prontera, troca Old Blue Boxes e Old Purple Boxes por equipamentos raros, minérios e frutos de Yggdrasil. Uma roxa vale cinco azuis, venha ela da recompensa de uma quest ou do corpo de um monstro. Abrir a caixa é sorte; entregá-la fechada é escolha. O equipamento trocado fica preso ao herói e entra na coleção do jogador: a cada Era, o Colecionador entrega outro igual ao herói novo, sem refino nem cartas. Consumíveis e minérios saem uma vez só.
 
+## Das tralhas raras
+
+41. **O que ninguém acha tem dono e tem preço.** O Mercador de Itens de Quest, na praça de Prontera, vende por zeny os materiais mais raros que as velhas histórias pedem, como os das espadas amaldiçoadas de Comodo. Ele sabe o que cada história exige e não vende uma peça além disso. Nada do que serve aos Selos Divinos passa pelo balcão.
+
 ## Da memória das provas
 
-41. **Prova vencida não se repete.** A missão antiga de Rune-Midgard que um jogador cumpre numa Era já nasce cumprida nos heróis dele nas Eras seguintes. O caminho que ela abre continua aberto; a recompensa, porém, foi paga uma vez e não volta. Cada jogador herda só o que ele mesmo cumpriu. A lista está em [[Quests que passam de run]].
+42. **Prova vencida não se repete.** A missão antiga de Rune-Midgard que um jogador cumpre numa Era já nasce cumprida nos heróis dele nas Eras seguintes. O caminho que ela abre continua aberto; a recompensa, porém, foi paga uma vez e não volta. Cada jogador herda só o que ele mesmo cumpriu. A lista está em [[Quests que passam de run]].
 
 ## Do servidor
 
-42. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
-43. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
+43. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
+44. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
 
 ---
 
