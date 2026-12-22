@@ -48,6 +48,7 @@ O servidor guarda o que acontece em cada run e muda o mundo para a run seguinte:
 - O monstro que matar um jogador volta nas runs seguintes como um mini-boss com nome, até alguém derrotá-lo.
 - Cada morte deixa uma lápide no local.
 - A quest da caverna de Payon (nível 50 ou mais, começa com o Coveiro Dalseok, na entrada da caverna) termina numa escolha da guilda, uma por run. Quebrar o sino corta os mortos-vivos da caverna pela metade; devolvê-lo aumenta em 50% e dá a cada um deles 1% de chance extra de soltar uma Old Blue Box. Vale a partir da run seguinte, até outra escolha.
+- A quest da torre de Geffen (nível 60 ou mais, começa com Osric, no bar de Geffen) também termina numa escolha da guilda, uma por run. Fechar a porta corta os monstros comuns da masmorra de Geffen pela metade; abrir aumenta em 50%. Vale a partir da run seguinte, até outra escolha.
 - Boss nunca enfrentado fica mais forte a cada run.
 - Cada run sorteia um modificador (mais EXP, mais drop, mais monstros etc.). A primeira run não tem modificador: é o test drive.
 - O teleporte só leva a lugares que o grupo já visitou, e os caminhos abertos valem para as runs seguintes.
