@@ -18,6 +18,7 @@ Estas missões não existem no Ragnarok original: foram escritas para a Saga ou 
 | [[#Quem Fechou a Porta]] | Torre de Geffen | 60 | Osric, no bar de Geffen |
 | [[#Ninguém Avisou Morroc]] | Esfinge | 60 | Yasmin, no acampamento de Morroc |
 | [[#Um Golpe a Menos]] | Ilha da Tartaruga | 70 | Jornadan, no porto de Alberta |
+| [[#Falta Um no Churrasco]] | Comodo | 70 | Banquinho Vazio, no acampamento de Comodo |
 | [[#Quando os Tigres Fumavam]] | Floresta de Payon | 80 | Capataz Gwangsu, em Payon |
 | [[#Sempre ao Seu Lado]] | Al de Baran | livre | Sylvia, na rua sul de Al de Baran |
 | [[#Portas Abertas]] | Várias cidades | 30 a 65 (sugerido) | Cronista das Guildas, na praça de Prontera |
@@ -118,6 +119,19 @@ Embaixo de Byalan qualquer um respira, e ninguém perguntou de quem é o ar. Enq
 
 - **Começa com:** Jacira, perto da marina de Izlude.
 - **Nível:** 50 ou mais.
+
+---
+
+# Missões que nem toda Era tem
+
+## Falta Um no Churrasco
+
+No acampamento de Comodo, cinco amigos assam carne e guardam um banquinho para quem não chega. Sempre dizem que o lugar está ocupado.
+
+- **Começa com:** o Banquinho Vazio, no acampamento de Comodo.
+- **Nível:** 70 ou mais, de preferência em party.
+- **Quando:** nem toda Era tem. Na maior parte do tempo, é só um banquinho. Quando Comodo amanhecer estranha, vale ir até lá.
+- **Recompensa:** EXP, 250.000 z, uma Old Purple Box e uma lembrança da história.
 
 ---
 
