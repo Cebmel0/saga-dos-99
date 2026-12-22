@@ -56,6 +56,12 @@ Alguém avisou que Morroc ia cair. O aviso chegou, foi assinado e sumiu na Esfin
 
 *O silêncio também é uma resposta.*
 
+## A Lei do Fôlego
+
+Embaixo de Byalan qualquer um respira, e ninguém perguntou de quem é o ar. Uma sereia o emprestou a um homem de Izlude, que prometeu voltar na maré seguinte. Quem vencer o rei do mar na praia decide, em nome de toda a guilda, se a promessa se cumpre. Se o homem desce, a canção termina e metade de Byalan descansa. Se volta para casa, o rei não perdoa: as águas se enchem e alguns dos seus carregam tesouros. A escolha só se cumpre na Era seguinte e dura até que outros heróis voltem à praia.
+
+*Promessa feita ao mar não prescreve.*
+
 ## A Lei dos Senhores
 
 Os Senhores do [[O Bestiário dos Senhores|Bestiário]] não esperam parados. A cada Era em que ninguém os enfrenta, crescem em poder. Um Senhor derrotado some na Era seguinte, e suas tropas ficam sem comando.
