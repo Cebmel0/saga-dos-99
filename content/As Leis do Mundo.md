@@ -38,6 +38,18 @@ No fundo da caverna de Payon há um sino que não deixa os mortos dormirem. Quem
 
 *Uma mão toca o sino. Todas ouvem.*
 
+## A Lei do Aluguel
+
+Os gatunos de Morroc moram na tumba de um rei e pagam por isso. Quando o ouro foi falso, o rei passou a cobrar em gente. Quem vencer o Contador diante da balança decide o contrato em nome de toda a guilda. Pago, o rei dorme e a Pirâmide se esvazia pela metade. Rasgado, ele manda cobrar: os corredores se enchem e alguns cobradores carregam tesouros. A escolha só se cumpre na Era seguinte e dura até que outros heróis voltem à balança.
+
+*Os mortos também conferem o troco.*
+
+## A Lei do Aviso
+
+Alguém avisou que Morroc ia cair. O aviso chegou, foi assinado e sumiu na Esfinge com seis mercenários. Quem encontrar os seis decide, em nome de toda a guilda, o que a cidade vai saber. Contada a verdade, eles voltam para casa e metade da Esfinge descansa. Guardado o silêncio, os mortos se levantam em maior número e alguns carregam tesouros. A escolha só se cumpre na Era seguinte e dura até que outros heróis desçam e decidam de novo.
+
+*O silêncio também é uma resposta.*
+
 ## A Lei dos Senhores
 
 Os Senhores do [[O Bestiário dos Senhores|Bestiário]] não esperam parados. A cada Era em que ninguém os enfrenta, crescem em poder. Um Senhor derrotado some na Era seguinte, e suas tropas ficam sem comando.

@@ -48,6 +48,7 @@ O servidor guarda o que acontece em cada run e muda o mundo para a run seguinte:
 - O monstro que matar um jogador volta nas runs seguintes como um mini-boss com nome, até alguém derrotá-lo.
 - Cada morte deixa uma lápide no local.
 - A quest da caverna de Payon (nível 50 ou mais, começa com o Coveiro Dalseok, na entrada da caverna) termina numa escolha da guilda, uma por run. Quebrar o sino corta os mortos-vivos da caverna pela metade; devolvê-lo aumenta em 50% e dá a cada um deles 1% de chance extra de soltar uma Old Blue Box. Vale a partir da run seguinte, até outra escolha.
+- As duas quests de Morroc terminam do mesmo jeito, cada uma com a sua escolha por run. A da Pirâmide (nível 50 ou mais) começa com Dalila, no acampamento: pagar o aluguel do rei corta os monstros comuns da Pirâmide pela metade; rasgar o contrato aumenta em 50%. A da Esfinge (nível 60 ou mais) começa com Yasmin, no mesmo acampamento: contar a verdade corta os da Esfinge pela metade; guardar o silêncio aumenta em 50%. Nas duas, a escolha que aumenta dá a cada monstro comum 1% de chance extra de soltar uma Old Blue Box.
 - Boss nunca enfrentado fica mais forte a cada run.
 - Cada run sorteia um modificador (mais EXP, mais drop, mais monstros etc.). A primeira run não tem modificador: é o test drive.
 - O teleporte só leva a lugares que o grupo já visitou, e os caminhos abertos valem para as runs seguintes.
