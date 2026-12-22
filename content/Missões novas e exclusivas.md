@@ -127,8 +127,6 @@ Embaixo de Byalan qualquer um respira, e ninguém perguntou de quem é o ar. Enq
 
 Quatro lenhadores sumiram na floresta de Payon, as árvores deram para andar e a vila já escolheu um culpado. Só uma menina que deixa mel numa pedra discorda.
 
-*Bicho não tampa pote.*
-
 - **Começa com:** Capataz Gwangsu, no centro de Payon.
 - **Nível:** 80 ou mais, de preferência em party.
 - **Quando:** só na Era em que o Eddga é o Senhor e enquanto ele estiver de pé. Vale começar antes da luta final.
