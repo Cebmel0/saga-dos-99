@@ -29,7 +29,7 @@ Cada encontro é uma **run**, e o projeto pega emprestada a estrutura dos jogos 
 | Falhar tem consequência | Se a party inteira morrer no boss, a run não conta |
 | Progressão entre runs | Ao fim da run, cada jogador guarda **um equipamento** para o personagem da próxima; consumíveis, materiais e cartas vão para um cofre coletivo |
 | Recompensa por vencer a run | Cada boss derrotado dá um item especial para a guilda, um só, que vale em todas as runs seguintes; no começo de cada run, o grupo escolhe quem fica com ele. O primeiro é a Presilha da Ganância, que puxa os itens do chão. Lista em [[O Relicário]] |
-| Moeda que atravessa as runs | Ao fim da run, o zeny vai para um cofre coletivo (perde 30% por run); na seguinte, cada um saca até 1/5 |
+| Moeda que atravessa as runs | Ao fim da run, o zeny vai para um cofre coletivo (perde 30% por run); na seguinte, ele é dividido em partes iguais entre os jogadores daquela run, e cada um saca até a sua |
 | Mapa que vai sendo revelado | Não há teleporte livre: a Kafra só leva a cidades, campos e entradas de masmorra que alguém do grupo já visitou, em qualquer run |
 | Atalhos desbloqueados | Quest de acesso a masmorra (Kiel Hyre, Thanatos, Laboratório de Lighthalzen, Santuário de Rachel, Amatsu, Ilha da Tartaruga, Ilha sem Nome e Abadia Profanada) feita por alguém do grupo libera a entrada para todos, nesta run e nas seguintes |
 | Base que vai sendo construída | Campo ou andar de masmorra limpo e com o Chefe do Território derrotado vira território da guilda; na entrada, o grupo paga para montar um assentamento com vendedor de poções, Kafra, curandeiro e vendedor de utilidades, que continua nas runs seguintes. Cada assentamento completo (Vila) dá um bônus permanente a todas as contas |

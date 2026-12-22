@@ -32,7 +32,7 @@ title: O Códex
 13. **O cofre é da guilda, não de um herói.** O Tesoureiro da Guilda guarda o zeny que atravessa as Eras.
 14. **Só se deposita depois da vitória.** O cofre só aceita depósitos quando o Senhor da Era cai.
 15. **O portal cobra pedágio.** A cada travessia de Era, o cofre perde 30% do zeny que guarda. Os itens atravessam inteiros.
-16. **A partilha é igual.** No início de cada Era, cada herói pode sacar até um quinto do cofre. O que não for sacado continua guardado.
+16. **A partilha é igual.** No início de cada Era, o cofre é dividido pelo número de heróis que vão jogá-la, e cada um pode sacar até a sua parte. O que não for sacado continua guardado.
 17. **O cofre também guarda o que não se veste.** Consumíveis, materiais e cartas vão para o cofre da guilda, sem pedágio, e qualquer herói pode retirá-los. Equipamento só atravessa a Era como relíquia. O que não for guardado se perde com a Era.
 
 ## Do mercador
