@@ -67,10 +67,14 @@ title: O Códex
 35. **A Kafra atende no coração da praça.** No centro de Prontera, uma Kafra e uma loja de utilidades poupam a caminhada até os cantos da cidade. A fonte ao lado delas está seca. Dizem que a água só volta para quem descer aos esgotos e enfrentar o que brilha no fundo. No dia em que voltar, ela cura quem beber, nesta Era e em todas as seguintes.
 36. **A forja e a botica não erram.** O Ferreiro da Guilda e o Alquimista da Guilda, na praça de Prontera, forjam armas e preparam poções como os mestres do ofício, sem falha. Nada sai pronto do balcão: cobram os mesmos metais, pedras, martelos e ervas que o ofício pede.
 
+## Dos troféus
+
+37. **Cada Senhor derrotado deixa um troféu.** É um só, da guilda inteira. A Zeladora dos Troféus, na praça de Prontera, guarda todos os que já foram ganhos e os entrega de novo a cada Era, sem ocupar a relíquia de ninguém. No início da Era, a guilda decide quem carrega cada um. A lista está no [[O Relicário|Relicário]].
+
 ## Do servidor
 
-37. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
-38. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
+38. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
+39. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
 
 ---
 
