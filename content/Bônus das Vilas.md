@@ -150,7 +150,7 @@ Bônus de habilidade só serve a quem tem a habilidade. Os de transclasse e das 
 | `mosk_fild02` | Arredores de Moscovia | HP recuperado por consumíveis +2%, SP recuperado por consumíveis +2% |
 | `moc_fild20` | Deserto de Sograt (20) | Defesa contra tamanho Pequeno +1% |
 | `moc_fild21` | Deserto de Sograt (21) | VIT +3 |
-| `moc_fild22` | Deserto de Sograt (22) | Defesa contra Chefes e MVPs +3% |
+| `moc_fild22` | Deserto de Sograt (22) | Defesa física contra o Morroc Ferido +10%, Defesa mágica contra o Morroc Ferido +10% |
 | `nif_fild03` |  | Dano crítico +2% |
 
 ## Masmorras
