@@ -66,11 +66,12 @@ title: O Códex
 34. **As técnicas de platina nascem com o herói.** O que antes exigia uma prova diante da guilda de cada classe, como os Primeiros Socorros, o Avanço Ofensivo ou a Bioética, o herói já sabe ao trilhar o caminho, sem gastar pontos.
 35. **A Kafra atende no coração da praça.** No centro de Prontera, uma Kafra e uma loja de utilidades poupam a caminhada até os cantos da cidade. A fonte ao lado delas está seca. Dizem que a água só volta para quem descer aos esgotos e enfrentar o que brilha no fundo. No dia em que voltar, ela cura quem beber, nesta Era e em todas as seguintes.
 36. **A forja e a botica não erram.** O Ferreiro da Guilda e o Alquimista da Guilda, na praça de Prontera, forjam armas e preparam poções como os mestres do ofício, sem falha. Nada sai pronto do balcão: cobram os mesmos metais, pedras, martelos e ervas que o ofício pede.
+37. **O homúnculo é fiel desde o primeiro sopro.** A criatura do Alquimista não sente fome nem abandona o dono. Só o sacrifício maior, o S.B.R.44 ou a Explosão Biológica, esgota esse laço, que leva uma hora para se refazer. Contra os Senhores, o S.B.R.44 não responde.
 
 ## Do servidor
 
-37. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
-38. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
+38. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
+39. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
 
 ---
 
