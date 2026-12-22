@@ -32,7 +32,7 @@ title: O Códex
 13. **O cofre é da guilda, não de um herói.** O Tesoureiro da Guilda guarda o zeny que atravessa as Eras.
 14. **Só se deposita depois da vitória.** O cofre só aceita depósitos quando o Senhor da Era cai.
 15. **O portal cobra pedágio.** A cada travessia de Era, o cofre perde 30% do zeny que guarda. Os itens atravessam inteiros.
-16. **A partilha é igual.** No início de cada Era, cada herói pode sacar até um quinto do cofre. O que não for sacado continua guardado.
+16. **A partilha é igual.** No início de cada Era, o cofre é dividido pelo número de heróis que vão jogá-la, e cada um pode sacar até a sua parte. O que não for sacado continua guardado.
 17. **O cofre também guarda o que não se veste.** Consumíveis, materiais e cartas vão para o cofre da guilda, sem pedágio, e qualquer herói pode retirá-los. Equipamento só atravessa a Era como relíquia. O que não for guardado se perde com a Era.
 
 ## Do mercador
@@ -73,10 +73,14 @@ title: O Códex
 
 39. **Cada Senhor derrotado deixa um troféu.** É um só, da guilda inteira. A Zeladora dos Troféus, na praça de Prontera, guarda todos os que já foram ganhos e os entrega de novo a cada Era, sem ocupar a relíquia de ninguém. No início da Era, a guilda decide quem carrega cada um. A lista está no [[O Relicário|Relicário]].
 
+## Das caixas velhas
+
+40. **Caixa fechada também é moeda.** O Colecionador de Caixas, na praça de Prontera, troca Old Blue Boxes e Old Purple Boxes por equipamentos raros, minérios e frutos de Yggdrasil. Uma roxa vale cinco azuis, venha ela da recompensa de uma quest ou do corpo de um monstro. Abrir a caixa é sorte; entregá-la fechada é escolha. O equipamento trocado fica preso ao herói e entra na coleção do jogador: a cada Era, o Colecionador entrega outro igual ao herói novo, sem refino nem cartas. Consumíveis e minérios saem uma vez só.
+
 ## Do servidor
 
-40. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
-41. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
+41. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
+42. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
 
 ---
 

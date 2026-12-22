@@ -37,6 +37,7 @@ E o portal se fecha até a próxima Era.
 - [[O Bestiário dos Senhores]]: os bosses que aguardam por nós.
 - [[A Guilda]]: os que respondem ao chamado.
 - [[Era I]]: a primeira de muitas.
+- [[Guia do GM]]: o roteiro de quem organiza, antes e depois de cada Era.
 
 ---
 
