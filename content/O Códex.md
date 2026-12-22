@@ -81,10 +81,14 @@ title: O Códex
 
 41. **O que ninguém acha tem dono e tem preço.** O Mercador de Itens de Quest, na praça de Prontera, vende por zeny os materiais mais raros que as velhas histórias pedem, como os das espadas amaldiçoadas de Comodo. Ele sabe o que cada história exige e não vende uma peça além disso. Nada do que serve aos Selos Divinos passa pelo balcão.
 
+## Da memória das provas
+
+42. **Prova vencida não se repete.** A missão antiga de Rune-Midgard que um jogador cumpre numa Era já nasce cumprida nos heróis dele nas Eras seguintes. O caminho que ela abre continua aberto; a recompensa, porém, foi paga uma vez e não volta. Cada jogador herda só o que ele mesmo cumpriu. A lista está em [[Quests que passam de run]].
+
 ## Do servidor
 
-42. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
-43. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
+43. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
+44. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
 
 ---
 
