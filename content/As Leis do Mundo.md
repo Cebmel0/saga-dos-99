@@ -38,6 +38,12 @@ No fundo da caverna de Payon há um sino que não deixa os mortos dormirem. Quem
 
 *Uma mão toca o sino. Todas ouvem.*
 
+## A Lei da Porta
+
+A torre de Geffen é uma tampa, e há quem bata do lado de baixo. Quem chegar ao selo decide seu destino em nome de toda a guilda. Fechada a porta, os nomes dos presos ficam gravados na pedra e metade dos monstros sob a torre descansa. Aberta, os presos saem, e com eles tudo o que os antigos magos temiam. A escolha só se cumpre na Era seguinte e dura até que outros heróis desçam e decidam de novo.
+
+*Quem tranca uma porta escolhe de que lado fica.*
+
 ## A Lei do Aluguel
 
 Os gatunos de Morroc moram na tumba de um rei e pagam por isso. Quando o ouro foi falso, o rei passou a cobrar em gente. Quem vencer o Contador diante da balança decide o contrato em nome de toda a guilda. Pago, o rei dorme e a Pirâmide se esvazia pela metade. Rasgado, ele manda cobrar: os corredores se enchem e alguns cobradores carregam tesouros. A escolha só se cumpre na Era seguinte e dura até que outros heróis voltem à balança.
