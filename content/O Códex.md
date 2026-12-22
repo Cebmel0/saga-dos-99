@@ -75,7 +75,7 @@ title: O Códex
 
 ## Das caixas velhas
 
-40. **Caixa fechada também é moeda.** O Colecionador de Caixas, na praça de Prontera, troca Old Blue Boxes e Old Purple Boxes por equipamentos raros, minérios e frutos de Yggdrasil. Uma roxa vale cinco azuis, venha ela da recompensa de uma quest ou do corpo de um monstro. Abrir a caixa é sorte; entregá-la fechada é escolha.
+40. **Caixa fechada também é moeda.** O Colecionador de Caixas, na praça de Prontera, troca Old Blue Boxes e Old Purple Boxes por equipamentos raros, minérios e frutos de Yggdrasil. Uma roxa vale cinco azuis, venha ela da recompensa de uma quest ou do corpo de um monstro. Abrir a caixa é sorte; entregá-la fechada é escolha. O equipamento trocado fica preso ao herói e entra na coleção do jogador: a cada Era, o Colecionador entrega outro igual ao herói novo, sem refino nem cartas. Consumíveis e minérios saem uma vez só.
 
 ## Do servidor
 
