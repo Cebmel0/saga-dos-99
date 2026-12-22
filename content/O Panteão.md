@@ -30,6 +30,8 @@ Legenda: ⚔️ lenda conquistada · 🕯️ aguardando seu herói
 
 ## Segundo Círculo: as classes expandidas
 
+*Aberto desde a Era I. Suas lendas não contam para abrir o Terceiro Círculo.*
+
 | Classe | Linhagem | Estado | Era | Herói |
 | --- | --- | --- | --- | --- |
 | Super Aprendiz | Aprendiz | 🕯️ | | |
