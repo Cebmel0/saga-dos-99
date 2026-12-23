@@ -17,6 +17,7 @@ Estas missões não existem no Ragnarok original: foram escritas para a Saga ou 
 | [[#O Sino dos Sem-Nome]] | Caverna de Payon | 50 | Coveiro Dalseok, na entrada da caverna |
 | [[#O Aluguel do Rei]] | Pirâmide | 50 | Dalila, no acampamento de Morroc |
 | [[#O Homem da Luneta]] | Izlude e Byalan | 50 | Jacira, perto da marina de Izlude |
+| [[#Quem Acendeu o Farol?]] | Farol de Pharos e Fortaleza de Sanderman | 50 | Rahasu, na Ilha do Farol de Pharos |
 | [[#Quem Fechou a Porta]] | Torre de Geffen | 60 | Osric, no bar de Geffen |
 | [[#Ninguém Avisou Morroc]] | Esfinge | 60 | Yasmin, no acampamento de Morroc |
 | [[#O Navio que Não Partiu]] | Glast Heim | 60 a 80 (sugerido) | Noêmia, na entrada de Glast Heim |
@@ -150,6 +151,19 @@ Embaixo de Byalan qualquer um respira, e ninguém perguntou de quem é o ar. Enq
 
 - **Começa com:** Jacira, perto da marina de Izlude.
 - **Nível:** 50 ou mais.
+
+---
+
+# Mistério na costa
+
+## Quem Acendeu o Farol?
+
+O Farol de Pharos está apagado há sessenta anos. Ontem à noite alguém viu a luz, mas a lâmpada estava fria. A guilda dos Arruaceiros, que mora embaixo dele, pediu que ninguém faça perguntas.
+
+- **Começa com:** Rahasu, na Ilha do Farol de Pharos.
+- **Nível:** 50 ou mais, de preferência em party.
+- **Caminho:** a ilha, a sede dos Arruaceiros, a praia de Kokomo e a Fortaleza de Sanderman.
+- **Recompensa:** EXP em várias etapas, uma Bandit Beard e um agrado que só faz sentido para quem jogou.
 
 ---
 
