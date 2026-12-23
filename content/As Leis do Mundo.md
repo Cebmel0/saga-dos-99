@@ -42,6 +42,8 @@ Há lugares em que um herói decide em nome de toda a guilda. O mundo não avisa
 
 Os Senhores do [[O Bestiário dos Senhores|Bestiário]] não esperam parados. A cada Era em que ninguém os enfrenta, crescem em poder. Um Senhor derrotado some na Era seguinte, e suas tropas ficam sem comando.
 
+Onde há uma história da Saga por terminar, o Senhor do lugar não se mostra. Ele só desperta quando um herói da guilda a leva até o fim e volta a se esconder na Era seguinte. O Golden Thief Bug nunca se escondeu de ninguém.
+
 *Adiar o confronto tem preço.*
 
 ## A Lei dos Caminhos
