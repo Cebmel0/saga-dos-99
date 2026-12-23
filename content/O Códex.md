@@ -10,7 +10,7 @@ title: O Códex
 
 1. **Uma Era por portal.** O servidor só abre nas LANs da guilda. Fora delas, Rune-Midgard dorme.
 2. **Todos nascem do zero.** Cada Era começa com personagens novos, que despertam na praça central de Prontera como Aprendizes de nível 10.
-3. **Zerar é chegar ao 99 e derrubar o Senhor da Era.** O boss é escolhido pela guilda antes do portal abrir, a partir do [[O Bestiário dos Senhores|Bestiário]].
+3. **Zerar é chegar ao 99 e derrubar o Senhor da Era.** O boss é escolhido pela guilda antes do portal abrir, a partir do [[O Bestiário dos Senhores|Bestiário]]. Se houver uma missão da Saga onde ele vive, ele só aparece depois que a guilda a cumprir. O Golden Thief Bug não segue essa lei.
 4. **A Era termina quando o Senhor cai.** Se a party inteira tombar diante dele, a Era não conta.
 
 ## Das classes

@@ -27,6 +27,7 @@ Estas missões não existem no Ragnarok original: foram escritas para a Saga ou 
 
 - **Em grupo.** Nas missões de combate, o que um membro da party abate conta para todos os que estão no mesmo mapa e na mesma etapa.
 - **Recompensas.** Cada uma sai uma vez por conta em cada Era.
+- **MVPs.** Onde há missão de combate, o MVP do lugar só aparece quando ela permite, quase sempre no fim. Basta um jogador da guilda chegar lá para liberá-lo a todos, com um aviso no servidor. Na Era seguinte ele some de novo. O Golden Thief Bug é a exceção: está sempre nos esgotos. Em Comodo e na floresta de Payon, o MVP só some quando a missão de lá pode ser feita.
 - **Escolhas da guilda.** Sete missões terminam numa decisão que vale para a guilda inteira. É uma por Era, a do primeiro que decidir. As consequências aparecem na Era seguinte e duram até outra escolha. Quais são, só quem joga descobre. Quem chega depois ainda joga a missão e recebe a recompensa.
 
 As sete missões com escolha pagam EXP a cada etapa, 250.000 z e uma Old Purple Box no fim, além de uma lembrança da história.

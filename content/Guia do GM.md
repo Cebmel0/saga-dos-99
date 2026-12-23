@@ -20,7 +20,7 @@ Roteiro de quem organiza a campanha, em ordem: o que fazer antes de abrir o serv
 
 1. Desligar a suspensão automática do PC do servidor.
 2. Ligar o banco de dados, o servidor e o cliente do navegador, nessa ordem.
-3. Entrar com a conta de GM e definir o Senhor: `@sagaboss <número do monstro>`. O Eddga, por exemplo, é `@sagaboss 1115`.
+3. Entrar com a conta de GM e definir o Senhor: `@sagaboss <número do monstro>`. O Eddga, por exemplo, é `@sagaboss 1115`. Se ele vive num lugar com missão da Saga, só aparece depois dela: `@sagamvp` mostra quem está preso ou solto.
 4. Da Era II em diante, informar quantos jogam: `@sagajogadores <número>`. Sem isso, ninguém saca a cota do cofre. Se alguém entrar depois, repita o comando com o número novo, de preferência antes dos saques.
 5. Conferir tudo com `@sagastatus`: Era, Senhor, cofre, jogadores e cota.
 6. Sortear a ordem de escolha das classes.
