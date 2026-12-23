@@ -204,7 +204,7 @@ Há um navio afundado debaixo de Glast Heim. Noêmia sabe que a família escapou
 - **Começa com:** Noêmia, na entrada de Glast Heim.
 - **Nível:** de 60 a 80, conforme a parte da cidade. A abadia, a cavalaria e as cavernas pedem party.
 - **Como é:** são sete missões, dos esgotos às cavernas, e um final. A primeira abre as cinco seguintes, em qualquer ordem. A sétima espera pelas outras seis.
-- **Para não se perder:** o minimapa marca em verde o que você procura, em azul a saída que leva até lá e em amarelo o que alguém deixou para trás. Digite `@glast` em qualquer lugar para ver o que falta.
+- **Para não se perder:** o minimapa marca em verde o que você procura, em azul a saída que leva até lá e em amarelo o que alguém deixou para trás. Noêmia também entrega o caderno dela, o item Signature Notebook. Dois cliques nele, em qualquer lugar, mostram o próximo passo e por onde sair.
 - **Vestígios:** 17 objetos espalhados pela cidade, um em cada parte. São opcionais, a guilda inteira procura junto e o que foi achado continua valendo nas próximas Eras.
 - **Recompensa:** EXP a cada etapa, uma Old Purple Box em cada uma das sete missões e uma lembrança no final. Quem ajudar a achar os 17 vestígios ganha um título que atravessa as Eras.
 
