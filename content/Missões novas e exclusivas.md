@@ -11,6 +11,7 @@ Estas missões não existem no Ragnarok original: foram escritas para a Saga ou 
 | [[#A Vingança de Anselmo]] | Prontera e campo dos Rockers | livre | Tobias, na praça de Prontera |
 | [[#Não vai na Mel]] | Sul de Prontera | livre | Mercadora ao lado da florista |
 | [[#A Sede de Prontera]] | Esgotos de Prontera | livre | Benta, na fila da fonte da praça |
+| [[#Ninguém Recebeu o Acerto]] | Mina do Mjolnir | 30 | Carrinho do Dwayne, na entrada da mina |
 | [[#O Último a Abandonar o Navio]] | Navio Naufragado | 45 | Martim, no porto de Alberta |
 | [[#O Sino dos Sem-Nome]] | Caverna de Payon | 50 | Coveiro Dalseok, na entrada da caverna |
 | [[#O Aluguel do Rei]] | Pirâmide | 50 | Dalila, no acampamento de Morroc |
@@ -121,6 +122,21 @@ Embaixo de Byalan qualquer um respira, e ninguém perguntou de quem é o ar. Enq
 
 - **Começa com:** Jacira, perto da marina de Izlude.
 - **Nível:** 50 ou mais.
+
+---
+
+# Missão de final único
+
+## Ninguém Recebeu o Acerto
+
+Dwayne vende os diamantes da mina do Mjolnir e, de repente, eles pararam de aparecer. No lugar deles havia um capacete de mineiro muito velho, com um nome riscado por dentro.
+
+*O serviço acabou há 25 anos. Ninguém avisou quem trabalhava.*
+
+- **Começa com:** o carrinho do Dwayne, na entrada da mina, no monte Mjolnir.
+- **Nível:** 30 ou mais, de preferência em party.
+- **Sem escolha da guilda.** A história termina de um jeito só, igual em todas as Eras.
+- **Recompensa:** EXP em várias etapas e uma lembrança da história.
 
 ---
 
