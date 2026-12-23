@@ -19,6 +19,7 @@ Estas missões não existem no Ragnarok original: foram escritas para a Saga ou 
 | [[#O Aluguel do Rei]] | Pirâmide | 50 | Dalila, no acampamento de Morroc |
 | [[#O Homem da Luneta]] | Izlude e Byalan | 50 | Jacira, perto da marina de Izlude |
 | [[#Quem Acendeu o Farol?]] | Farol de Pharos e Fortaleza de Sanderman | 50 | Rahasu, na Ilha do Farol de Pharos |
+| [[#O Idiota das Ervas]] | Labirinto da Floresta | 55 | Breno, na entrada do Labirinto da Floresta |
 | [[#Quem Fechou a Porta]] | Torre de Geffen | 60 | Osric, no bar de Geffen |
 | [[#Ninguém Avisou Morroc]] | Esfinge | 60 | Yasmin, no acampamento de Morroc |
 | [[#O Navio que Não Partiu]] | Glast Heim | 60 a 80 (sugerido) | Noêmia, na entrada de Glast Heim |
@@ -101,6 +102,18 @@ Stacey passou anos perguntando se os orcs namoram e todo mundo riu dela. Agora e
 - **Começa com:** Stacey, em Geffen.
 - **Caminho:** a caverna e a vila dos orcs, a vila dos goblins e o subsolo da torre de Al de Baran.
 - **Nível:** 40 ou mais. Para a torre, 50 ou mais e de preferência em party.
+- **Sem escolha da guilda.** A história termina de um jeito só, igual em todas as Eras.
+- **Recompensa:** EXP em várias etapas, 250.000 z, uma Old Purple Box e uma lembrança da história.
+
+## O Idiota das Ervas
+
+Todo mundo que passa pelo Labirinto da Floresta ouve o guarda falar do idiota que entrou para colher ervas e nunca voltou. Ontem apareceu um barbante novo, amarrado num galho.
+
+*Nó simples é verdade. Nó duplo é mentira.*
+
+- **Começa com:** Breno, na entrada do Labirinto da Floresta, ao norte de Prontera.
+- **Nível:** 55 ou mais, de preferência em party.
+- **Para não se perder:** durante a missão, o minimapa marca a saída certa de cada clareira e o chat diz quantas passagens faltam. Há também atalhos oferecidos pelo caminho. As marcas continuam para quem terminar.
 - **Sem escolha da guilda.** A história termina de um jeito só, igual em todas as Eras.
 - **Recompensa:** EXP em várias etapas, 250.000 z, uma Old Purple Box e uma lembrança da história.
 
