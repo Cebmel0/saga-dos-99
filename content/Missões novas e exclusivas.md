@@ -4,7 +4,7 @@ title: Missões novas e exclusivas
 
 > Rune-Midgard guardou histórias que nenhum outro mundo conta.
 
-Estas missões não existem no Ragnarok original: foram escritas para a Saga ou refeitas para ela. Todas podem ser jogadas na [[Era I]].
+Estas missões não existem no Ragnarok original: foram escritas para a Saga ou refeitas para ela.
 
 | Missão | Onde | Nível | Começa com |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@ Estas missões não existem no Ragnarok original: foram escritas para a Saga ou 
 | [[#Falta Um no Churrasco]] | Comodo | 70 | Banquinho Vazio, no acampamento de Comodo |
 | [[#Quando os Tigres Fumavam]] | Floresta de Payon | 80 | Capataz Gwangsu, em Payon |
 | [[#Sempre ao Seu Lado]] | Al de Baran | livre | Sylvia, na rua sul de Al de Baran |
+| [[#A Torre Guarda Alguma Coisa]] | Torre do Relógio e Rune-Midgard | 80 | Bell Keeper, na praça de Al de Baran |
 | [[#Portas Abertas]] | Várias cidades | 30 a 65 (sugerido) | Cronista das Guildas, na praça de Prontera |
 
 ## Como funcionam
@@ -149,6 +150,22 @@ Quatro lenhadores sumiram na floresta de Payon, as árvores deram para andar e a
 
 ---
 
+# A história que espera pelas outras
+
+## A Torre Guarda Alguma Coisa
+
+O relógio de Al de Baran nunca errou um minuto. Pelo reino, gente que não se conhece começa a contar a mesma coisa: três batidas.
+
+- **Começa com:** Bell Keeper, na praça de Al de Baran.
+- **Nível:** 80 ou mais, de preferência em party.
+- **Quando:** depois que a guilda tiver concluído nove missões, somando todas as Eras e todos os jogadores: A Sede de Prontera, O Sino dos Sem-Nome, Quem Fechou a Porta, O Aluguel do Rei, Ninguém Avisou Morroc, O Homem da Luneta, O Último a Abandonar o Navio, Um Golpe a Menos e Sempre ao Seu Lado. Um aviso no servidor diz que chegou a hora.
+- **Pistas:** vale conversar com quem reclama de coisas estranhas nas cidades. O que essas pessoas contam muda conforme a guilda avança.
+- **Uma vez só.** Esta história acontece uma única vez em toda a Saga. Depois que alguém a termina, os outros têm até o fim daquela Era.
+- **O caminho do norte:** a estrada para Juno está fechada e o aeroplano de Izlude está suspenso. É esta missão que resolve isso, para sempre e para todos.
+- **Recompensa:** EXP a cada etapa, 1.000.000 z, uma Old Purple Box e um título que atravessa as Eras.
+
+---
+
 # Histórias sem combate e ofícios
 
 ## Sempre ao Seu Lado
@@ -172,6 +189,7 @@ Seis provas de ofício do Ragnarok, refeitas e abertas a qualquer classe. O Cron
 | Mercenário | Killtin e Esmille, na guilda dos Mercenários | 60 |
 | Bardo | Rapaz Assustado, no norte de Prontera | 65 |
 
+- **Sábio e Alquimista** começam em Juno e só podem ser feitas depois que a estrada do norte abrir.
 - **Recompensa de cada uma:** 100.000 z, EXP e um pacote de itens do ofício. A prova não ensina a habilidade, que continua com quem é da classe.
 - **Quem fechar as seis,** na mesma Era ou em várias, ganha para sempre o título "Amigo das Guildas" e um chapéu só visual.
 

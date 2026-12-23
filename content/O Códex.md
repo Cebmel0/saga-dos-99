@@ -85,10 +85,14 @@ title: O Códex
 
 42. **Prova vencida não se repete.** A missão antiga de Rune-Midgard que um jogador cumpre numa Era já nasce cumprida nos heróis dele nas Eras seguintes. O caminho que ela abre continua aberto; a recompensa, porém, foi paga uma vez e não volta. Cada jogador herda só o que ele mesmo cumpriu. A lista está em [[Quests que passam de run]].
 
+## Da estrada do norte
+
+43. **O norte está fechado.** A estrada de Al de Baran para Juno treme e o aeroplano de Izlude não sai do chão. Nada do que vem depois de Juno pode ser alcançado, nem pela Kafra. O caminho se abre uma vez, quando a guilda descobrir por quê, e nunca mais se fecha. A história está em [[Missões novas e exclusivas]].
+
 ## Do servidor
 
-43. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
-44. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
+44. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
+45. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
 
 ---
 
