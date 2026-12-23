@@ -19,6 +19,7 @@ Estas missões não existem no Ragnarok original: foram escritas para a Saga ou 
 | [[#O Homem da Luneta]] | Izlude e Byalan | 50 | Jacira, perto da marina de Izlude |
 | [[#Quem Fechou a Porta]] | Torre de Geffen | 60 | Osric, no bar de Geffen |
 | [[#Ninguém Avisou Morroc]] | Esfinge | 60 | Yasmin, no acampamento de Morroc |
+| [[#O Navio que Não Partiu]] | Glast Heim | 60 a 80 (sugerido) | Noêmia, na entrada de Glast Heim |
 | [[#Um Golpe a Menos]] | Ilha da Tartaruga | 70 | Jornadan, no porto de Alberta |
 | [[#Falta Um no Churrasco]] | Comodo | 70 | Banquinho Vazio, no acampamento de Comodo |
 | [[#Quando os Tigres Fumavam]] | Floresta de Payon | 80 | Capataz Gwangsu, em Payon |
@@ -175,6 +176,23 @@ Quatro lenhadores sumiram na floresta de Payon, as árvores deram para andar e a
 - **Nível:** 80 ou mais, de preferência em party.
 - **Quando:** só na Era em que o Eddga é o Senhor e enquanto ele estiver de pé. Vale começar antes da luta final.
 - **Recompensa:** EXP a cada etapa, 250.000 z, uma Old Purple Box e uma lembrança da história.
+
+---
+
+# Uma cidade inteira para explorar
+
+## O Navio que Não Partiu
+
+Há um navio afundado debaixo de Glast Heim. Noêmia sabe que a família escapou nele e, todo ano, vem até o portão e não entra. Se o navio afundou, como foi que eles chegaram?
+
+*Quem ficou para trás ainda está no mesmo lugar.*
+
+- **Começa com:** Noêmia, na entrada de Glast Heim.
+- **Nível:** de 60 a 80, conforme a parte da cidade. A abadia, a cavalaria e as cavernas pedem party.
+- **Como é:** são sete missões, dos esgotos às cavernas, e um final. A primeira abre as cinco seguintes, em qualquer ordem. A sétima espera pelas outras seis.
+- **Para não se perder:** o minimapa marca em verde o que você procura, em azul a saída que leva até lá e em amarelo o que alguém deixou para trás. Digite `@glast` em qualquer lugar para ver o que falta.
+- **Vestígios:** 17 objetos espalhados pela cidade, um em cada parte. São opcionais, a guilda inteira procura junto e o que foi achado continua valendo nas próximas Eras.
+- **Recompensa:** EXP a cada etapa, uma Old Purple Box em cada uma das sete missões e uma lembrança no final. Quem ajudar a achar os 17 vestígios ganha um título que atravessa as Eras.
 
 ---
 
