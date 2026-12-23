@@ -13,7 +13,7 @@ Não entram nesta regra os Selos Divinos, que já somam o progresso do grupo int
 
 ## A lista
 
-A segunda coluna mostra outras quests que pedem aquela como requisito.
+A segunda coluna mostra outras quests que pedem aquela como requisito. As que passam por Juno ou por cidades mais ao norte esperam a estrada abrir (ver [[Missões novas e exclusivas]]).
 
 | Quest | Abre |
 | --- | --- |

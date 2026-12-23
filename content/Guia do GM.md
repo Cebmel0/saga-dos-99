@@ -20,7 +20,7 @@ Roteiro de quem organiza a campanha, em ordem: o que fazer antes de abrir o serv
 
 1. Desligar a suspensão automática do PC do servidor.
 2. Ligar o banco de dados, o servidor e o cliente do navegador, nessa ordem.
-3. Entrar com a conta de GM e definir o Senhor: `@sagaboss <número do monstro>`. O Eddga, por exemplo, é `@sagaboss 1115`. Se ele vive num lugar com missão da Saga, só aparece depois dela: `@sagamvp` mostra quem está preso ou solto.
+3. Entrar com a conta de GM e definir o Senhor: `@sagaboss <número do monstro>`. O Eddga, por exemplo, é `@sagaboss 1115`. Se ele vive num lugar com missão da Saga, só aparece depois dela: `@sagamvp` mostra quem está preso ou solto. Enquanto a estrada do norte estiver fechada, não escolha um Senhor que viva de Juno para cima.
 4. Da Era II em diante, informar quantos jogam: `@sagajogadores <número>`. Sem isso, ninguém saca a cota do cofre. Se alguém entrar depois, repita o comando com o número novo, de preferência antes dos saques.
 5. Conferir tudo com `@sagastatus`: Era, Senhor, cofre, jogadores e cota.
 6. Sortear a ordem de escolha das classes.
@@ -29,7 +29,7 @@ Roteiro de quem organiza a campanha, em ordem: o que fazer antes de abrir o serv
 
 ## Durante a Era
 
-- Os comandos de GM servem só para preparar a Era. É a lei 40 do [[O Códex|Códex]].
+- Os comandos de GM servem só para preparar a Era. É a lei 44 do [[O Códex|Códex]].
 - Não repita o `@sagaboss` depois que o Senhor cair: o comando apaga a vitória e fecha os depósitos.
 - Se a party inteira morrer no Senhor, a Era não conta.
 
