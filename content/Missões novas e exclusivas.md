@@ -11,6 +11,7 @@ Estas missões não existem no Ragnarok original: foram escritas para a Saga ou 
 | [[#A Vingança de Anselmo]] | Prontera e campo dos Rockers | livre | Tobias, na praça de Prontera |
 | [[#Não vai na Mel]] | Sul de Prontera | livre | Mercadora ao lado da florista |
 | [[#A Sede de Prontera]] | Esgotos de Prontera | livre | Benta, na fila da fonte da praça |
+| [[#Tudo Que Cai no Chão]] | Morroc e Formigueiro Infernal | 35 | Akira, em Morroc |
 | [[#O Último a Abandonar o Navio]] | Navio Naufragado | 45 | Martim, no porto de Alberta |
 | [[#O Sino dos Sem-Nome]] | Caverna de Payon | 50 | Coveiro Dalseok, na entrada da caverna |
 | [[#O Aluguel do Rei]] | Pirâmide | 50 | Dalila, no acampamento de Morroc |
@@ -60,6 +61,21 @@ Há uma florista no sul de Prontera. Há também quem não queira que você comp
 - **Começa com:** a mercadora ao lado da florista, no sul de Prontera.
 - **Nível:** livre, sem combate. São três perguntas, e errar uma volta para a primeira.
 - **Recompensa:** uma Old Blue Box e um conselho.
+
+---
+
+# Para o meio do caminho
+
+## Tudo Que Cai no Chão
+
+Toda noite somem coisas em Morroc. A cidade já tem um culpado, um aprendiz de gatuno que jura ter visto um pão andando sozinho pela rua. Só um estudioso de formigas acredita nele.
+
+*Junte os seus itens do chão. Alguém está de olho neles.*
+
+- **Começa com:** Akira, em Morroc.
+- **Caminho:** os dois andares do Formigueiro Infernal.
+- **Nível:** 35 ou mais, de preferência em party.
+- **Recompensa:** EXP a cada etapa, 250.000 z, uma Old Purple Box e uma lembrança da história.
 
 ---
 
