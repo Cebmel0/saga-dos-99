@@ -13,6 +13,7 @@ Estas missões não existem no Ragnarok original: foram escritas para a Saga ou 
 | [[#A Sede de Prontera]] | Esgotos de Prontera | livre | Benta, na fila da fonte da praça |
 | [[#Ninguém Recebeu o Acerto]] | Mina do Mjolnir | 30 | Carrinho do Dwayne, na entrada da mina |
 | [[#Tudo Que Cai no Chão]] | Morroc e Formigueiro Infernal | 35 | Akira, em Morroc |
+| [[#A Ordem de Voltar]] | Vila dos Orcs, vila dos goblins e Al de Baran | 40 | Stacey, em Geffen |
 | [[#O Último a Abandonar o Navio]] | Navio Naufragado | 45 | Martim, no porto de Alberta |
 | [[#O Sino dos Sem-Nome]] | Caverna de Payon | 50 | Coveiro Dalseok, na entrada da caverna |
 | [[#O Aluguel do Rei]] | Pirâmide | 50 | Dalila, no acampamento de Morroc |
@@ -90,6 +91,18 @@ Toda noite somem coisas em Morroc. A cidade já tem um culpado, um aprendiz de g
 - **Caminho:** os dois andares do Formigueiro Infernal.
 - **Nível:** 35 ou mais, de preferência em party.
 - **Recompensa:** EXP a cada etapa, 250.000 z, uma Old Purple Box e uma lembrança da história.
+
+## A Ordem de Voltar
+
+Stacey passou anos perguntando se os orcs namoram e todo mundo riu dela. Agora ela tem nas mãos uma carta de amor, escrita por uma orc e nunca entregue.
+
+*Embaixo do relógio do norte, alguém ainda espera uma resposta.*
+
+- **Começa com:** Stacey, em Geffen.
+- **Caminho:** a caverna e a vila dos orcs, a vila dos goblins e o subsolo da torre de Al de Baran.
+- **Nível:** 40 ou mais. Para a torre, 50 ou mais e de preferência em party.
+- **Sem escolha da guilda.** A história termina de um jeito só, igual em todas as Eras.
+- **Recompensa:** EXP em várias etapas, 250.000 z, uma Old Purple Box e uma lembrança da história.
 
 ---
 
@@ -218,7 +231,7 @@ O relógio de Al de Baran nunca errou um minuto. Pelo reino, gente que não se c
 
 - **Começa com:** Bell Keeper, na praça de Al de Baran.
 - **Nível:** 80 ou mais, de preferência em party.
-- **Quando:** depois que a guilda tiver concluído nove missões, somando todas as Eras e todos os jogadores: A Sede de Prontera, O Sino dos Sem-Nome, Quem Fechou a Porta, O Aluguel do Rei, Ninguém Avisou Morroc, O Homem da Luneta, O Último a Abandonar o Navio, Um Golpe a Menos e Sempre ao Seu Lado. Um aviso no servidor diz que chegou a hora.
+- **Quando:** depois que a guilda tiver concluído dez missões, somando todas as Eras e todos os jogadores: A Sede de Prontera, O Sino dos Sem-Nome, Quem Fechou a Porta, O Aluguel do Rei, Ninguém Avisou Morroc, O Homem da Luneta, O Último a Abandonar o Navio, Um Golpe a Menos, Sempre ao Seu Lado e A Ordem de Voltar. Um aviso no servidor diz que chegou a hora.
 - **Pistas:** vale conversar com quem reclama de coisas estranhas nas cidades. O que essas pessoas contam muda conforme a guilda avança.
 - **Uma vez só.** Esta história acontece uma única vez em toda a Saga. Depois que alguém a termina, os outros têm até o fim daquela Era.
 - **O caminho do norte:** a estrada para Juno está fechada e o aeroplano de Izlude está suspenso. É esta missão que resolve isso, para sempre e para todos.
