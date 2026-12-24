@@ -71,6 +71,17 @@ Detalhes em [[As Leis do Mundo]]. O retrato atualizado fica em [[O Estado do Mun
 9. Comodidades para a run caber no encontro: reset de atributos e habilidades grátis até o nível 40 e pago depois disso (de 50.000 z por serviço entre os níveis 41 e 50 até 300.000 z entre 91 e 99, com 50.000 z a mais por dezena; atributos e habilidades são cobrados separados), remoção de cartas sem falha (por zeny), armazém da guilda que dura só a run, gemas (usadas em algumas poções do Alquimista da Guilda) e flechas à venda perto da Mestra das Classes, Kafra e loja de utilidades no centro da praça de Prontera, roupas de 3ª e 4ª classe, cores e penteados de graça e só como visual (Alfaiate da Guilda, na praça), habilidades de quest das classes (platina) liberadas sem quest, peso base dobrado e metade da perda de EXP ao morrer. O homúnculo do Alquimista não sente fome e está sempre com a intimidade alta, então não precisa de comida e pode evoluir assim que o dono tiver a Pedra Filosofal. As habilidades S.B.R.44 e Explosão Biológica gastam essa intimidade, que leva 1 hora para encher de novo, e o S.B.R.44 não funciona contra MVP.
 10. Ninguém precisa de um personagem só para forjar ou fazer poções: na praça de Prontera, o Ferreiro da Guilda forja armas (com elemento e Fragmentos de Estrela, se quiser) e o Alquimista da Guilda prepara poções, com 100% de êxito. Eles não vendem nada pronto: cobram os mesmos materiais do ofício (metais, pedras, martelo ou Mini Fornalha, ervas, frascos e Tigela de Mistura). O Chefe de Cozinha, ao lado do Alquimista, segue a mesma lógica: faz sucos (1 fruta e 1 garrafa vazia) e as comidas de atributo (+1 a +10 por 20 minutos) com os ingredientes da receita, sem livro nem kit de culinária.
 11. O servidor tem quests próprias, que não existem no Ragnarok original. Onde cada uma começa e o nível estão em [[Missões novas e exclusivas]]. Nos lugares com quest de combate, o MVP só aparece depois que alguém do grupo a termina, e isso recomeça a cada run. A exceção é o Golden Thief Bug, que está sempre lá.
+12. Todas as classes têm Recuo Rápido, Salto e Corrida, sem gastar pontos. A distância depende da classe:
+
+| Classes | Recuo Rápido | Salto | Corrida |
+| --- | --- | --- | --- |
+| Gatuno, Mercenário, Arruaceiro | 5 células, sem recarga | 6 células, recarga de 2 s | 1 s para largar |
+| Arqueiro, Caçador, Bardo, Odalisca, Monge, Ninja, Justiceiro | 3 células | 4 células | 1 s para largar |
+| Espadachim, Mercador e as segundas classes deles | 2 células | 4 células | 1,5 s para largar |
+| Aprendiz, Super Aprendiz, Mago, Noviço e as demais classes deles | 2 células | 2 células | 1,5 s para largar |
+| Taekwon, Mestre Taekwon, Espiritualista | 3 células | com pontos, até 10 células | com pontos, até largar na hora |
+
+Onde a tabela não diz outra coisa, o Recuo Rápido e o Salto têm 3 s de recarga. Na diagonal, o Salto alcança um pouco menos. Ele passa por cima de paredes e água, mas não funciona dentro das casas nem em mapas que proíbem teleporte. A Corrida segue em linha reta até ser usada de novo ou até bater em algo. DES encurta o preparo dos dois.
 
 As regras completas, com o tom da campanha, estão em [[O Códex]]. O andamento das classes fica em [[O Panteão]].
 
