@@ -89,10 +89,14 @@ title: O Códex
 
 43. **O norte está fechado.** A estrada de Al de Baran para Juno treme e o aeroplano de Izlude não sai do chão. Nada do que vem depois de Juno pode ser alcançado, nem pela Kafra. O caminho se abre uma vez, quando a guilda descobrir por quê, e nunca mais se fecha. A história está em [[Missões novas e exclusivas]].
 
+## Do passo do herói
+
+44. **Todo herói sabe sair do lugar.** O Recuo Rápido dos Gatunos, o Salto e a Corrida dos Taekwons agora são de todos, sem gastar pontos. Cada caminho tem o seu fôlego: o Gatuno recua e salta mais longe, o Arqueiro e o Monge vêm logo atrás, o Mago e o Noviço dão passos curtos. Nos saltos e na corrida, ninguém alcança o Taekwon que se dedica a eles.
+
 ## Do servidor
 
-44. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
-45. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
+45. **O mestre do portal não usa seus poderes.** Comandos de GM servem apenas para preparar a Era.
+46. **O que acontece na Era fica nas Crônicas.** Cada Era ganha sua página, com a party, o Senhor derrotado e as relíquias escolhidas.
 
 ---
 
