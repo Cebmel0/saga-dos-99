@@ -10,6 +10,7 @@ Estas missões não existem no Ragnarok original: foram escritas para a Saga ou 
 | --- | --- | --- | --- |
 | [[#A Vingança de Anselmo]] | Prontera e campo dos Rockers | livre | Tobias, na praça de Prontera |
 | [[#Não vai na Mel]] | Sul de Prontera | livre | Mercadora ao lado da florista |
+| [[#Cantos da cidade]] | Prontera | livre | Seis moradores, cada um num canto da cidade |
 | [[#A Sede de Prontera]] | Esgotos de Prontera | livre | Benta, na fila da fonte da praça |
 | [[#Ninguém Recebeu o Acerto]] | Mina do Mjolnir | 30 | Carrinho do Dwayne, na entrada da mina |
 | [[#Tudo Que Cai no Chão]] | Morroc e Formigueiro Infernal | 35 | Akira, em Morroc |
@@ -66,6 +67,14 @@ Há uma florista no sul de Prontera. Há também quem não queira que você comp
 - **Começa com:** a mercadora ao lado da florista, no sul de Prontera.
 - **Nível:** livre, sem combate. São três perguntas, e errar uma volta para a primeira.
 - **Recompensa:** uma Old Blue Box e um conselho.
+
+## Cantos da cidade
+
+Longe da praça, a cidade também tem problemas. São pequenos, estranhos e ninguém mais passou por lá para ouvir.
+
+- **Onde:** seis missões curtas em Prontera, uma em cada canto. Procure a marca amarela no minimapa.
+- **Nível:** livre, sem combate. Cada uma pede uma coisa diferente: memória, atenção, dedução ou pernas.
+- **Recompensa:** um chapéu por missão. Não deixa ninguém mais forte, só mais apresentável. Ou menos.
 
 ---
 
