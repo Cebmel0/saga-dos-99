@@ -29,7 +29,7 @@ Roteiro de quem organiza a campanha, em ordem: o que fazer antes de abrir o serv
 
 ## Durante a Era
 
-- Os comandos de GM servem só para preparar a Era. É a lei 44 do [[O Códex|Códex]].
+- Os comandos de GM servem só para preparar a Era. É a lei 45 do [[O Códex|Códex]].
 - Não repita o `@sagaboss` depois que o Senhor cair: o comando apaga a vitória e fecha os depósitos.
 - Se a party inteira morrer no Senhor, a Era não conta.
 
