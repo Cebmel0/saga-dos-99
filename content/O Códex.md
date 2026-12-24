@@ -50,7 +50,7 @@ title: O Códex
 
 ## Dos territórios
 
-25. **Território se conquista com sangue.** Num campo ou em qualquer andar de masmorra, da entrada ao mais fundo, a guilda abate tantos monstros quanto o lugar abriga. Então surge o Chefe do Território, mais forte e mais rico que seus iguais, e quem o derruba toma o mapa para a guilda. Derrubar o Líder de uma terra abandonada também a conquista.
+25. **Território se conquista com sangue.** Num campo ou em qualquer andar de masmorra, da entrada ao mais fundo, a guilda abate tantos monstros quanto o lugar abriga. Então surge o Chefe do Território, maior, envolto em aura, mais forte e mais rico que seus iguais, e quem o derruba toma o mapa para a guilda. Derrubar o Líder de uma terra abandonada também a conquista.
 26. **O assentamento se ergue com zeny e não cai.** No Marco do Assentamento, na entrada do mapa, qualquer herói paga para erguer um Acampamento (30.000 z), depois um Posto (80.000 z) e por fim uma Vila (200.000 z). O que foi erguido continua de pé nas Eras seguintes. Cada Vila concede uma bênção permanente a todos os heróis da guilda, de hoje e das Eras por vir, conforme a terra em que foi erguida: a lista está em [[Bônus das Vilas]]. Quem nunca tomou um território pode começar por Tobias, na praça de Prontera (ver [[Missões novas e exclusivas]]).
 
 ## Das comodidades
