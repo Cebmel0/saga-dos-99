@@ -14,6 +14,7 @@ Estas missões não existem no Ragnarok original: foram escritas para a Saga ou 
 | [[#A Sede de Prontera]] | Esgotos de Prontera | livre | Benta, na fila da fonte da praça |
 | [[#Ninguém Recebeu o Acerto]] | Mina do Mjolnir | 30 | Carrinho do Dwayne, na entrada da mina |
 | [[#Tudo Que Cai no Chão]] | Morroc e Formigueiro Infernal | 35 | Akira, em Morroc |
+| [[#Aguardando Assinatura]] | Campo a oeste de Geffen | 35 | Carmina, na entrada leste do campo |
 | [[#A Ordem de Voltar]] | Vila dos Orcs, vila dos goblins e Al de Baran | 40 | Stacey, em Geffen |
 | [[#O Último a Abandonar o Navio]] | Navio Naufragado | 45 | Martim, no porto de Alberta |
 | [[#O Sino dos Sem-Nome]] | Caverna de Payon | 50 | Coveiro Dalseok, na entrada da caverna |
@@ -101,6 +102,18 @@ Toda noite somem coisas em Morroc. A cidade já tem um culpado, um aprendiz de g
 - **Caminho:** os dois andares do Formigueiro Infernal.
 - **Nível:** 35 ou mais, de preferência em party.
 - **Recompensa:** EXP a cada etapa, 250.000 z, uma Old Purple Box e uma lembrança da história.
+
+## Aguardando Assinatura
+
+A oeste de Geffen há um campo com tendas, carroças, varais com roupa e nenhum morador à vista. Quem anda por ali agora são os kobolds. Carmina morava lá e procura as páginas do livro da vila.
+
+*A vila pediu ajuda a Prontera. Prontera respondeu.*
+
+- **Começa com:** Carmina, na entrada leste do campo (`gef_fild05`, 346, 312), para quem chega de Geffen.
+- **Nível:** 35 ou mais, de preferência em party.
+- **O que se encontra:** páginas de diário, cartas e quem restou da vila, espalhados pelo mapa.
+- **Sem escolha da guilda.** A história termina de um jeito só, igual em todas as Eras.
+- **Recompensa:** EXP em várias etapas, 100.000 z e uma lembrança da história.
 
 ## A Ordem de Voltar
 
