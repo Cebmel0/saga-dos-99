@@ -82,7 +82,7 @@ Longe da praça, a cidade também tem problemas. São pequenos, estranhos e ning
 
 No meio das rotas há acampamentos. Quem para neles olha em volta e repara no que os apressados não veem: o que as abelhas caçam, do que vivem as flores gigantes do Mjolnir, por que um tronco não apodrece.
 
-- **Onde:** ao lado das 22 fogueiras, nos campos entre as cidades. A marca amarela aparece no minimapa assim que você entra no campo e fica verde quando já dá para entregar.
+- **Onde:** ao lado das 24 fogueiras, nos campos entre as cidades. A marca amarela aparece no minimapa assim que você entra no campo e fica verde quando já dá para entregar.
 - **Nível:** livre. O pedido é pequeno: alguns monstros ou alguns itens, ali mesmo no campo. Quem anda em grupo caça junto.
 - **Recompensa:** experiência e uma lembrança, uma vez por conta em cada Era.
 
