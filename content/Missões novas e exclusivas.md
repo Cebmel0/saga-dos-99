@@ -10,7 +10,7 @@ Estas missões não existem no Ragnarok original: foram escritas para a Saga ou 
 | --- | --- | --- | --- |
 | [[#A Vingança de Anselmo]] | Prontera e campo dos Rockers | livre | Tobias, na praça de Prontera |
 | [[#Não vai na Mel]] | Sul de Prontera | livre | Mercadora ao lado da florista |
-| [[#Cantos da cidade]] | As sete cidades iniciais | livre | Moradores nos cantos de cada cidade |
+| [[#Cantos da cidade]] | As sete cidades iniciais e Comodo | livre | Moradores nos cantos de cada cidade |
 | [[#Ao redor da fogueira]] | Acampamentos nas rotas entre as cidades | livre | Quem espera ao lado do fogo |
 | [[#A Sede de Prontera]] | Esgotos de Prontera | livre | Benta, na fila da fonte da praça |
 | [[#Ninguém Recebeu o Acerto]] | Mina do Mjolnir | 30 | Carrinho do Dwayne, na entrada da mina |
@@ -74,7 +74,7 @@ Há uma florista no sul de Prontera. Há também quem não queira que você comp
 
 Longe da praça, a cidade também tem problemas. São pequenos, estranhos e ninguém mais passou por lá para ouvir.
 
-- **Onde:** seis missões curtas em Prontera e quatro em cada uma das outras cidades: Izlude, Geffen, Payon, Morroc, Alberta e Al de Baran. Procure a marca amarela no minimapa.
+- **Onde:** seis missões curtas em Prontera e quatro em cada uma das outras cidades: Izlude, Geffen, Payon, Morroc, Alberta, Al de Baran e Comodo. Procure a marca amarela no minimapa.
 - **Nível:** livre, sem combate. Cada uma pede uma coisa diferente: memória, atenção, dedução ou pernas.
 - **Recompensa:** um chapéu por missão. Não deixa ninguém mais forte, só mais apresentável. Ou menos.
 
