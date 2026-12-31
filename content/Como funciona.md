@@ -22,7 +22,7 @@ Cada encontro é uma **run**, e o projeto pega emprestada a estrutura dos jogos 
 
 | Ideia roguelike | Como funciona aqui |
 | --- | --- |
-| Cada run começa do zero | Todo mundo cria um personagem novo, que já nasce em Prontera como Aprendiz nível 10/10; a Mestra das Classes, na praça, faz a primeira classe e depois a segunda (nível de classe 40), sem quest. As expandidas (Super Aprendiz, Ninja, Justiceiro e Taekwon, com as evoluções Mestre Taekwon e Espiritualista) estão liberadas desde a primeira run |
+| Cada run começa do zero | Todo mundo cria um personagem novo, que já nasce em Izlude como Aprendiz nível 10/10 e vai a pé até Prontera; a Mestra das Classes, na praça de Prontera, faz a primeira classe e depois a segunda (nível de classe 40), sem quest. As expandidas (Super Aprendiz, Ninja, Justiceiro e Taekwon, com as evoluções Mestre Taekwon e Espiritualista) estão liberadas desde a primeira run |
 | Equipamento inicial | Na loja de armaduras de Prontera, o Intendente da Guilda vende por 1z um kit básico com a arma da sua classe e 500 Poções Vermelhas Compactas; o kit fica preso ao personagem e não pode ser vendido, trocado nem guardado para a próxima run |
 | Slots em equipamentos | Na praça de Prontera, o Ourives da Guilda abre slots em armas e armaduras que têm versão com mais slots, por zeny, com 50% de êxito; se falhar, perde-se só o zeny e a peça fica como estava, com refino e cartas encaixadas |
 | Troca de caixas | Na praça de Prontera, o Colecionador de Caixas troca Old Blue Box (1 ponto) e Old Purple Box (5 pontos), de quest ou de drop, por equipamentos úteis para as builds, minérios e consumíveis. Os preços vão de 1 a 150 pontos. O equipamento comprado volta em todas as runs seguintes, preso ao personagem e sem refino nem cartas |
